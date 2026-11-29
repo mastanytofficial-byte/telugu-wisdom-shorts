@@ -1,7 +1,7 @@
 {
-  "runCount": 294,
-  "lastTitle": "చెప్పి నేర్చుకో",
-  "lastDate": "2026-11-28T13:26:07.248Z",
+  "runCount": 295,
+  "lastTitle": "రేపటి మూడు పనులు",
+  "lastDate": "2026-11-29T09:45:27.490Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1911,10 +1911,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "నేర్చుకున్నది గుర్తుండాలంటే ఎలా?",
       "concept": null
+    },
+    {
+      "title": "రేపటి మూడు పనులు",
+      "screen": "రాత్రి పడుకునే ముందు రేపు చేయాల్సిన ముఖ్యమైన మూడు పనులను రాసుకుంటే ఉదయం ఏం చేయాలో ఆలోచించే శక్తి మిగులుతుంది, ఈ రాత్రే ఈ అలవాటు మొదలుపెట్టు.",
+      "image": "an open window overlooking terraced green hills at dawn, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "రేపు ఏం చేయాలో ముందే తెలుసా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "35879035",
     "36798463",
     "36131592",
     "25857692",
@@ -1953,10 +1960,10 @@
     "29886727",
     "27223232",
     "39477088",
-    "15365452"
+    "15365452",
+    "29474764"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
@@ -1995,7 +2002,8 @@
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "STAY CALM 🍃",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
