@@ -1,7 +1,7 @@
 {
-  "runCount": 296,
-  "lastTitle": "నిన్ను నువ్వు ఒప్పుకో",
-  "lastDate": "2026-11-29T13:40:50.736Z",
+  "runCount": 297,
+  "lastTitle": "విమర్శను వినడం",
+  "lastDate": "2026-11-30T10:55:23.353Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1927,10 +1927,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "నిన్ను నువ్వు ఒప్పుకుంటావా?",
       "concept": null
+    },
+    {
+      "title": "విమర్శను వినడం",
+      "screen": "విమర్శ వినగానే సమర్థించుకోవడం కంటే ఒక్క శ్వాస తీసుకుని పూర్తిగా వింటే అందులో నీకు ఉపయోగపడే విషయం దొరుకుతుంది, కాబట్టి విమర్శకు మొదట జవాబు కాకుండా ధన్యవాదం చెప్పి చూడు.",
+      "image": "a close view of a bell in a temple at sunrise, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "విమర్శను ఎలా వినాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "36131592",
     "25857692",
     "35571635",
     "29971210",
@@ -1969,10 +1976,10 @@
     "39477088",
     "15365452",
     "29474764",
-    "28829391"
+    "28829391",
+    "41127144"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
@@ -2011,7 +2018,8 @@
     "STAY CALM 🍃",
     "KEEP GROWING 🌱",
     "NEW BEGINNING 🌅",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
