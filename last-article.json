@@ -1,7 +1,7 @@
 {
-  "runCount": 297,
-  "lastTitle": "విమర్శను వినడం",
-  "lastDate": "2026-11-30T10:55:23.353Z",
+  "runCount": 298,
+  "lastTitle": "అందరి సలహా వినకు",
+  "lastDate": "2026-11-30T19:38:02.858Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1935,10 +1935,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "విమర్శను ఎలా వినాలి?",
       "concept": null
+    },
+    {
+      "title": "అందరి సలహా వినకు",
+      "screen": "ప్రతి ఒక్కరి సలహా పాటిస్తే చివరికి నీ మనసు గందరగోళం అవుతుంది, ఎందుకంటే ప్రతి సలహా వాళ్ల పరిస్థితి నుంచి వస్తుంది, కాబట్టి సలహాలు వినండి కానీ నిర్ణయం నీదే చేసుకో.",
+      "image": "a quiet beach at dusk with gentle waves and purple sky, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "అందరి సలహా వింటే ఏమవుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "25857692",
     "35571635",
     "29971210",
     "6316945",
@@ -1977,10 +1984,10 @@
     "15365452",
     "29474764",
     "28829391",
-    "41127144"
+    "41127144",
+    "12601922"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
@@ -2019,7 +2026,8 @@
     "KEEP GROWING 🌱",
     "NEW BEGINNING 🌅",
     "INNER POWER 🔥",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
