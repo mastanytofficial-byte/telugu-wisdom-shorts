@@ -1,7 +1,7 @@
 {
-  "runCount": 298,
-  "lastTitle": "అందరి సలహా వినకు",
-  "lastDate": "2026-11-30T19:38:02.858Z",
+  "runCount": 299,
+  "lastTitle": "వద్దంటే కావాలనిపిస్తుంది",
+  "lastDate": "2026-12-01T18:28:21.353Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1943,10 +1943,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "అందరి సలహా వింటే ఏమవుతుంది?",
       "concept": null
+    },
+    {
+      "title": "వద్దంటే కావాలనిపిస్తుంది",
+      "screen": "ఎవరైనా ఒక పని చేయవద్దని గట్టిగా ఆదేశిస్తే దాన్నే చేయాలనే కోరిక పెరుగుతుంది, అందుకే నేరుగా ఆజ్ఞలు ఇవ్వడం కంటే కారణం చెప్పి ఎంచుకునే అవకాశం ఇవ్వడం మంచిది.",
+      "image": "a rain-washed cobblestone square at dusk with lamps, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "వద్దంటే ఎందుకు ఎక్కువ కావాలనిపిస్తుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "35571635",
     "29971210",
     "6316945",
     "31260594",
@@ -1985,10 +1992,10 @@
     "29474764",
     "28829391",
     "41127144",
-    "12601922"
+    "12601922",
+    "28074591"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
@@ -2027,7 +2034,8 @@
     "NEW BEGINNING 🌅",
     "INNER POWER 🔥",
     "SILENT POWER 🤫",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
