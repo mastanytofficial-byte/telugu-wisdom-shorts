@@ -1,7 +1,7 @@
 {
-  "runCount": 299,
-  "lastTitle": "వద్దంటే కావాలనిపిస్తుంది",
-  "lastDate": "2026-12-01T18:28:21.353Z",
+  "runCount": 300,
+  "lastTitle": "నువ్వు ఊహించినంత కాదు",
+  "lastDate": "2026-12-02T07:14:17.625Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1951,10 +1951,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "వద్దంటే ఎందుకు ఎక్కువ కావాలనిపిస్తుంది?",
       "concept": null
+    },
+    {
+      "title": "నువ్వు ఊహించినంత కాదు",
+      "screen": "నువ్వు ఎంత భయపడుతున్నా లేదా ఎంత నమ్మకంగా ఉన్నా ఎదుటివాళ్లకు అది అంత స్పష్టంగా కనిపించదు, మన మనసులో జరిగేది బయటకు తక్కువే తెలుస్తుంది, కాబట్టి భయపడకుండా ముందడుగు వేయి.",
+      "image": "a hot cup of tea on a balcony railing at sunrise over hills, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "నీ భయం ఇతరులకు కనిపిస్తుందా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "29971210",
     "6316945",
     "31260594",
     "39069048",
@@ -1993,10 +2000,10 @@
     "28829391",
     "41127144",
     "12601922",
-    "28074591"
+    "28074591",
+    "37350757"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
@@ -2035,7 +2042,8 @@
     "INNER POWER 🔥",
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
