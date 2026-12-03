@@ -1,7 +1,7 @@
 {
-  "runCount": 301,
-  "lastTitle": "వినయం బలం",
-  "lastDate": "2026-12-03T08:01:49.420Z",
+  "runCount": 302,
+  "lastTitle": "కొద్దిగా చేస్తే",
+  "lastDate": "2026-12-03T15:03:18.908Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1967,10 +1967,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "అన్నీ తెలుసనుకుంటే ఏమవుతుంది?",
       "concept": null
+    },
+    {
+      "title": "కొద్దిగా చేస్తే",
+      "screen": "ఏ పనైనా రోజూ చాలా కొద్దిగా అయినా చేస్తే ఆగకుండా కొనసాగే అలవాటు ఏర్పడుతుంది, కాబట్టి రోజుకు ఒక్క పేజీ చదవడం లేదా ఒక్క నిమిషం వ్యాయామం వంటి చిన్న లక్ష్యంతో మొదలుపెట్టు.",
+      "image": "a path through tall grass with golden backlight, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "అలవాటు మొదలుపెట్టడానికి సులభమైన మార్గం ఏది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "31260594",
     "39069048",
     "35172241",
     "26825540",
@@ -2009,7 +2016,8 @@
     "12601922",
     "28074591",
     "37350757",
-    "32078691"
+    "32078691",
+    "39137891"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2029,7 +2037,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2051,7 +2058,8 @@
     "LIFE LESSON 💡",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
