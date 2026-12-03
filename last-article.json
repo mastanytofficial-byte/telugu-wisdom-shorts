@@ -1,7 +1,7 @@
 {
-  "runCount": 300,
-  "lastTitle": "నువ్వు ఊహించినంత కాదు",
-  "lastDate": "2026-12-02T07:14:17.625Z",
+  "runCount": 301,
+  "lastTitle": "వినయం బలం",
+  "lastDate": "2026-12-03T08:01:49.420Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1959,10 +1959,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "నీ భయం ఇతరులకు కనిపిస్తుందా?",
       "concept": null
+    },
+    {
+      "title": "వినయం బలం",
+      "screen": "నాకు తెలియదు, నువ్వు చెప్పు అని అనగలిగే వినయం బలహీనత కాదు, అది ఎదుగుదలకు తలుపు, ఎందుకంటే అన్నీ తెలుసనుకునేవాళ్లు కొత్తది నేర్చుకోరు.",
+      "image": "a quiet road through misty pine forest at first light, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "అన్నీ తెలుసనుకుంటే ఏమవుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "6316945",
     "31260594",
     "39069048",
     "35172241",
@@ -2001,7 +2008,8 @@
     "41127144",
     "12601922",
     "28074591",
-    "37350757"
+    "37350757",
+    "32078691"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2022,7 +2030,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2043,7 +2050,8 @@
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
     "MINDSET 🧠",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
