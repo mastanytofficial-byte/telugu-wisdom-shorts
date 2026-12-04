@@ -1,7 +1,7 @@
 {
-  "runCount": 302,
-  "lastTitle": "కొద్దిగా చేస్తే",
-  "lastDate": "2026-12-03T15:03:18.908Z",
+  "runCount": 303,
+  "lastTitle": "చాలు అనుకో",
+  "lastDate": "2026-12-04T15:13:53.525Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1975,10 +1975,17 @@
       "topLabel": "NEW BEGINNING 🌅",
       "hook": "అలవాటు మొదలుపెట్టడానికి సులభమైన మార్గం ఏది?",
       "concept": null
+    },
+    {
+      "title": "చాలు అనుకో",
+      "screen": "ప్రతిదీ ఉత్తమమైనదే కావాలనుకునేవాళ్లు తరచుగా ఎక్కువ ఒత్తిడికి లోనవుతారని, ఇది చాలు అనుకునేవాళ్లు ఎక్కువ తృప్తిగా ఉంటారని పరిశోధనలు సూచిస్తాయి, కాబట్టి మంచిది దొరికితే ఆగడం నేర్చుకో.",
+      "image": "a quiet seaside bench facing a pink sunset, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "ఎప్పుడూ ఉత్తమమే కావాలా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39069048",
     "35172241",
     "26825540",
     "34078236",
@@ -2017,7 +2024,8 @@
     "28074591",
     "37350757",
     "32078691",
-    "39137891"
+    "39137891",
+    "35129342"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2036,7 +2044,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2059,7 +2066,8 @@
     "MINDSET 🧠",
     "BE BRAVE 🦁",
     "SILENT POWER 🤫",
-    "NEW BEGINNING 🌅"
+    "NEW BEGINNING 🌅",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
