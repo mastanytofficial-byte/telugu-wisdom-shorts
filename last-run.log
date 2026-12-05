@@ -1,0 +1,166 @@
+[2026-12-05T13:37:07.504Z] Using verified curated quote (179 unused incl. this one): చెప్పి చేస్తే
+[2026-12-05T13:37:07.505Z] SCREEN (23w): నీ లక్ష్యాన్ని ఒక స్నేహితుడికి చెప్పి అప్పుడప్పుడు అతడికి నివేదిక ఇస్తానని మాట ఇస్తే ఆ పని వదిలేయడం కష్టమవుతుంది, ఎందుకంటే ఇతరుల ముందు మాట నిలబెట్టుకోవాలనే భావన బలంగా ఉంటుంది.
+[2026-12-05T13:37:07.505Z] HOOK: లక్ష్యం ఎందుకు మధ్యలో ఆగిపోతుంది?
+[2026-12-05T13:37:07.505Z] HIGHLIGHT: స్నేహితుడికి, మాట
+[2026-12-05T13:37:07.505Z] TOP LABEL: KEEP GROWING 🌱
+[2026-12-05T13:37:08.480Z] Using Pexels motion video background: /home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bg.mp4 (id=9193618)
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bg.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-08-16T00:02:17.000000Z
+  Duration: 00:00:28.30, start: 0.000000, bitrate: 5415 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 5412 kb/s, 30 fps, 30 tbr, 30 tbn (default)
+    Metadata:
+      creation_time   : 2021-08-16T00:02:17.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bgframe.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, bt709, progressive), 1080x1920, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mjpeg
+      creation_time   : 2021-08-16T00:02:17.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5c474cc12640] The specified filename '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bgframe.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5c474cc12640] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x5c474cc12540] video:93KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=9.3 Lsize=N/A time=00:00:00.03 bitrate=N/A speed=0.158x elapsed=0:00:00.21    
+[2026-12-05T13:37:21.599Z] BGM: bgm-3.mp3
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bg.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    creation_time   : 2021-08-16T00:02:17.000000Z
+  Duration: 00:00:28.30, start: 0.000000, bitrate: 5415 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 5412 kb/s, 30 fps, 30 tbr, 30 tbn (default)
+    Metadata:
+      creation_time   : 2021-08-16T00:02:17.000000Z
+      handler_name    : L-SMASH Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : AVC Coding
+Input #1, mp3, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/assets/bgm-3.mp3':
+  Metadata:
+    artist          : MANTHU5
+    title           : policeodu movie love bgm status song
+    encoder         : Lavf58.76.100
+  Duration: 00:00:22.02, start: 0.023021, bitrate: 320 kb/s
+  Stream #1:0: Audio: mp3 (mp3float), 48000 Hz, stereo, fltp, 320 kb/s, start 0.023021
+    Metadata:
+      encoder         : Lavc58.13
+Input #2, concat, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/frames/list.txt':
+  Duration: N/A, start: 0.000000, bitrate: N/A
+  Stream #2:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (h264) -> scale:default
+  Stream #1:0 (mp3float) -> volume:default
+  Stream #2:0 (png) -> overlay
+  overlay:default -> Stream #0:0 (libx264)
+  afade:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 0x624a3a894900] using SAR=1/1
+[libx264 @ 0x624a3a894900] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0x624a3a894900] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0x624a3a894900] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=6 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=20.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/output.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42mp41isomavc1
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 25 fps, 12800 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    frame=   22 fps= 22 q=25.0 size=     768KiB time=00:00:00.80 bitrate=7864.8kbits/s speed=0.796x elapsed=0:00:01.00    frame=   48 fps= 32 q=25.0 size=    1536KiB time=00:00:01.84 bitrate=6838.7kbits/s speed=1.22x elapsed=0:00:01.50    frame=   71 fps= 35 q=25.0 size=    2048KiB time=00:00:02.76 bitrate=6078.8kbits/s speed=1.37x elapsed=0:00:02.00    frame=   87 fps= 35 q=25.0 size=    2816KiB time=00:00:03.40 bitrate=6785.0kbits/s speed=1.36x elapsed=0:00:02.50    frame=  109 fps= 36 q=25.0 size=    3584KiB time=00:00:04.28 bitrate=6859.9kbits/s speed=1.42x elapsed=0:00:03.00    frame=  131 fps= 37 q=25.0 size=    4096KiB time=00:00:05.16 bitrate=6502.9kbits/s speed=1.47x elapsed=0:00:03.50    frame=  151 fps= 38 q=25.0 size=    4864KiB time=00:00:05.96 bitrate=6685.6kbits/s speed=1.49x elapsed=0:00:04.01    frame=  166 fps= 37 q=25.0 size=    5376KiB time=00:00:06.56 bitrate=6713.5kbits/s speed=1.45x elapsed=0:00:04.51    frame=  183 fps= 36 q=25.0 size=    5888KiB time=00:00:07.24 bitrate=6662.3kbits/s speed=1.44x elapsed=0:00:05.01    frame=  201 fps= 36 q=25.0 size=    6656KiB time=00:00:07.96 bitrate=6850.0kbits/s speed=1.44x elapsed=0:00:05.51    frame=  217 fps= 36 q=25.0 size=    7168KiB time=00:00:08.60 bitrate=6828.0kbits/s speed=1.43x elapsed=0:00:06.01    frame=  239 fps= 37 q=25.0 size=    7936KiB time=00:00:09.48 bitrate=6857.8kbits/s speed=1.45x elapsed=0:00:06.52    frame=  262 fps= 37 q=25.0 size=    8704KiB time=00:00:10.40 bitrate=6856.1kbits/s speed=1.48x elapsed=0:00:07.02    frame=  285 fps= 38 q=25.0 size=    9472KiB time=00:00:11.32 bitrate=6854.7kbits/s speed= 1.5x elapsed=0:00:07.52    frame=  311 fps= 39 q=25.0 size=   10496KiB time=00:00:12.36 bitrate=6956.6kbits/s speed=1.54x elapsed=0:00:08.02    frame=  337 fps= 40 q=25.0 size=   11264KiB time=00:00:13.40 bitrate=6886.2kbits/s speed=1.57x elapsed=0:00:08.52    frame=  361 fps= 40 q=25.0 size=   12032KiB time=00:00:14.36 bitrate=6864.0kbits/s speed=1.59x elapsed=0:00:09.03    [out#0/mp4 @ 0x624a3a74cac0] video:12862KiB audio:246KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.097025%
+frame=  392 fps= 42 q=-1.0 Lsize=   13121KiB time=00:00:15.60 bitrate=6890.0kbits/s speed=1.67x elapsed=0:00:09.31    
+[libx264 @ 0x624a3a894900] frame I:2     Avg QP:15.14  size:161623
+[libx264 @ 0x624a3a894900] frame P:188   Avg QP:17.73  size: 56851
+[libx264 @ 0x624a3a894900] frame B:202   Avg QP:21.06  size: 10686
+[libx264 @ 0x624a3a894900] consecutive B-frames: 16.3% 37.8% 21.4% 24.5%
+[libx264 @ 0x624a3a894900] mb I  I16..4: 49.6%  5.0% 45.4%
+[libx264 @ 0x624a3a894900] mb P  I16..4: 12.9%  1.0%  1.3%  P16..4: 21.7% 12.3% 13.3%  0.0%  0.0%    skip:37.4%
+[libx264 @ 0x624a3a894900] mb B  I16..4:  0.1%  0.0%  0.0%  B16..8: 11.1%  4.8%  1.5%  direct:10.2%  skip:72.3%  L0:24.4% L1:49.7% BI:25.9%
+[libx264 @ 0x624a3a894900] 8x8 transform intra:6.7% inter:46.1%
+[libx264 @ 0x624a3a894900] coded y,uvDC,uvAC intra: 16.7% 61.7% 39.5% inter: 20.5% 8.2% 0.2%
+[libx264 @ 0x624a3a894900] i16 v,h,dc,p: 94%  4%  1%  0%
+[libx264 @ 0x624a3a894900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  8% 36% 21%  4%  5%  3%  9%  3% 10%
+[libx264 @ 0x624a3a894900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  8% 50% 11%  3%  5%  3%  9%  2%  9%
+[libx264 @ 0x624a3a894900] i8c dc,h,v,p: 53% 32% 10%  5%
+[libx264 @ 0x624a3a894900] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x624a3a894900] kb/s:6719.31
+[aac @ 0x624a3a891a40] Qavg: 502.368
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, image2, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/bgframe.jpg':
+  Duration: 00:00:00.04, start: 0.000000, bitrate: 19015 kb/s
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Input #1, png_pipe, from '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/thumb_text.png':
+  Duration: N/A, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (mjpeg) -> scale:default
+  Stream #1:0 (png) -> overlay
+  overlay:default -> Stream #0:0 (mjpeg)
+Press [q] to stop, [?] for help
+[swscaler @ 0x7fbbc8b299c0] deprecated pixel format used, make sure you did set range correctly
+Output #0, image2, to '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/thumbnail.jpg':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mjpeg, yuv444p(pc, bt470bg/unknown/unknown, progressive), 1080x1920, q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mjpeg
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5b8603b28380] The specified filename '/home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/thumbnail.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5b8603b28380] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x5b8603b29500] video:237KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=2.0 Lsize=N/A time=00:00:00.04 bitrate=N/A speed=0.333x elapsed=0:00:00.12    
+[2026-12-05T13:37:31.907Z] Thumbnail generated: /home/runner/work/telugu-wisdom-shorts/telugu-wisdom-shorts/work/thumbnail.jpg
+[2026-12-05T13:37:34.064Z] Uploaded and PUBLISHED: https://www.youtube.com/watch?v=-3x0Dgkiz9U
+[2026-12-05T13:37:37.171Z] Custom thumbnail set
