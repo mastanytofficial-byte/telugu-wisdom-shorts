@@ -1,7 +1,7 @@
 {
-  "runCount": 303,
-  "lastTitle": "చాలు అనుకో",
-  "lastDate": "2026-12-04T15:13:53.525Z",
+  "runCount": 304,
+  "lastTitle": "నమ్మకం ఎలా పెరుగుతుంది",
+  "lastDate": "2026-12-05T10:03:07.851Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1983,10 +1983,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "ఎప్పుడూ ఉత్తమమే కావాలా?",
       "concept": null
+    },
+    {
+      "title": "నమ్మకం ఎలా పెరుగుతుంది",
+      "screen": "చిన్న పని పూర్తి చేసిన ప్రతిసారీ నేను చేయగలను అనే నమ్మకం పెరుగుతుంది, అందుకే పెద్ద లక్ష్యం కోసం ఎదురుచూడకుండా ఈరోజు ఒక చిన్న పని పూర్తి చేసి నమ్మకాన్ని నిర్మించుకో.",
+      "image": "a campfire glow near a tent under the milky way, cinematic vertical photography",
+      "topLabel": "INNER POWER 🔥",
+      "hook": "నమ్మకం పెంచుకోవడం ఎలా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "35172241",
     "26825540",
     "34078236",
     "39657528",
@@ -2025,7 +2032,8 @@
     "37350757",
     "32078691",
     "39137891",
-    "35129342"
+    "35129342",
+    "11519329"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2043,7 +2051,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2067,7 +2074,8 @@
     "BE BRAVE 🦁",
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "INNER POWER 🔥"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
