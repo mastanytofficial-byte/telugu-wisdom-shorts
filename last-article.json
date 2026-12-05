@@ -1,7 +1,7 @@
 {
-  "runCount": 304,
-  "lastTitle": "నమ్మకం ఎలా పెరుగుతుంది",
-  "lastDate": "2026-12-05T10:03:07.851Z",
+  "runCount": 305,
+  "lastTitle": "చెప్పి చేస్తే",
+  "lastDate": "2026-12-05T13:37:37.172Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1991,10 +1991,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "నమ్మకం పెంచుకోవడం ఎలా?",
       "concept": null
+    },
+    {
+      "title": "చెప్పి చేస్తే",
+      "screen": "నీ లక్ష్యాన్ని ఒక స్నేహితుడికి చెప్పి అప్పుడప్పుడు అతడికి నివేదిక ఇస్తానని మాట ఇస్తే ఆ పని వదిలేయడం కష్టమవుతుంది, ఎందుకంటే ఇతరుల ముందు మాట నిలబెట్టుకోవాలనే భావన బలంగా ఉంటుంది.",
+      "image": "a rooftop silhouette of a city waking up at sunrise, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "లక్ష్యం ఎందుకు మధ్యలో ఆగిపోతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "26825540",
     "34078236",
     "39657528",
     "19956220",
@@ -2033,7 +2040,8 @@
     "32078691",
     "39137891",
     "35129342",
-    "11519329"
+    "11519329",
+    "9193618"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2050,7 +2058,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2075,7 +2082,8 @@
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
