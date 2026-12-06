@@ -1,7 +1,7 @@
 {
-  "runCount": 306,
-  "lastTitle": "పొగడ్తను ఒప్పుకో",
-  "lastDate": "2026-12-06T09:46:55.414Z",
+  "runCount": 307,
+  "lastTitle": "వాయిదా కారణం",
+  "lastDate": "2026-12-06T13:50:25.805Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2007,10 +2007,17 @@
       "topLabel": "TRUE WORDS ⏳",
       "hook": "ఎవరైనా పొగిడితే ఏమనాలి?",
       "concept": null
+    },
+    {
+      "title": "వాయిదా కారణం",
+      "screen": "పనిని వాయిదా వేయడం బద్ధకం వల్ల కాదు, ఆ పని ఇచ్చే ఒత్తిడి నుంచి తప్పించుకోవాలనే ప్రయత్నం వల్ల ఎక్కువగా జరుగుతుంది, భయపడే భాగాన్ని ముందు చిన్నగా చేసి చూడు.",
+      "image": "a hand holding a glowing paper lantern at night, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "ఎందుకు వాయిదా వేస్తున్నావు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39657528",
     "19956220",
     "25753973",
     "11469051",
@@ -2049,7 +2056,8 @@
     "35129342",
     "11519329",
     "9193618",
-    "39012690"
+    "39012690",
+    "39387426"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2064,7 +2072,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2091,7 +2098,8 @@
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
-    "TRUE WORDS ⏳"
+    "TRUE WORDS ⏳",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
