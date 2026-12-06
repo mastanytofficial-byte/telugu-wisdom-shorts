@@ -1,7 +1,7 @@
 {
-  "runCount": 305,
-  "lastTitle": "చెప్పి చేస్తే",
-  "lastDate": "2026-12-05T13:37:37.172Z",
+  "runCount": 306,
+  "lastTitle": "పొగడ్తను ఒప్పుకో",
+  "lastDate": "2026-12-06T09:46:55.414Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -1999,10 +1999,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "లక్ష్యం ఎందుకు మధ్యలో ఆగిపోతుంది?",
       "concept": null
+    },
+    {
+      "title": "పొగడ్తను ఒప్పుకో",
+      "screen": "ఎవరైనా పొగిడినప్పుడు అబ్బే ఏమీ లేదు అని తోసేయడం కంటే ధన్యవాదాలు అని ఒప్పుకోవడం మంచిది, ఎందుకంటే అది వాళ్లను, నిన్ను ఇద్దరినీ సంతోషపెడుతుంది.",
+      "image": "a quiet bus stop in warm evening light, cinematic vertical photography",
+      "topLabel": "TRUE WORDS ⏳",
+      "hook": "ఎవరైనా పొగిడితే ఏమనాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "34078236",
     "39657528",
     "19956220",
     "25753973",
@@ -2041,7 +2048,8 @@
     "39137891",
     "35129342",
     "11519329",
-    "9193618"
+    "9193618",
+    "39012690"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2057,7 +2065,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2083,7 +2090,8 @@
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "TRUE WORDS ⏳"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
