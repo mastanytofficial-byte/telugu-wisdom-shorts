@@ -1,7 +1,7 @@
 {
-  "runCount": 307,
-  "lastTitle": "వాయిదా కారణం",
-  "lastDate": "2026-12-06T13:50:25.805Z",
+  "runCount": 308,
+  "lastTitle": "నీ చేతిలో ఉన్నవి",
+  "lastDate": "2026-12-07T10:52:56.509Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2015,10 +2015,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "ఎందుకు వాయిదా వేస్తున్నావు?",
       "concept": null
+    },
+    {
+      "title": "నీ చేతిలో ఉన్నవి",
+      "screen": "వర్షం ఎప్పుడు పడాలో నీ చేతిలో లేదు, కానీ గొడుగు తెచ్చుకోవడం నీ చేతిలో ఉంది, అందుకే నియంత్రించలేని వాటి గురించి చింతించడం మానేసి నియంత్రించగలిగిన వాటిపైనే శక్తి పెట్టు.",
+      "image": "a mountain trail with a small tent at blue hour, cinematic vertical photography",
+      "topLabel": "STAY CALM 🍃",
+      "hook": "చింత ఎవరిని కాపాడుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "19956220",
     "25753973",
     "11469051",
     "15202170",
@@ -2057,7 +2064,8 @@
     "11519329",
     "9193618",
     "39012690",
-    "39387426"
+    "39387426",
+    "6961633"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2071,7 +2079,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2099,7 +2106,8 @@
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "STAY CALM 🍃"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
