@@ -1,7 +1,7 @@
 {
-  "runCount": 308,
-  "lastTitle": "నీ చేతిలో ఉన్నవి",
-  "lastDate": "2026-12-07T10:52:56.509Z",
+  "runCount": 309,
+  "lastTitle": "అందరూ చేస్తున్నారని",
+  "lastDate": "2026-12-07T15:59:35.149Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2023,10 +2023,17 @@
       "topLabel": "STAY CALM 🍃",
       "hook": "చింత ఎవరిని కాపాడుతుంది?",
       "concept": null
+    },
+    {
+      "title": "అందరూ చేస్తున్నారని",
+      "screen": "అందరూ చేస్తున్నారు కదా అని మనం చాలా పనులు ఆలోచించకుండానే చేస్తాం, ఏదైనా చేసే ముందు నాకు నిజంగా ఇది కావాలా అని ఒక్క క్షణం అడుగు.",
+      "image": "a campfire on a hilltop under a starry sky, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "అందరూ చేస్తే నువ్వూ చేస్తావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "25753973",
     "11469051",
     "15202170",
     "31044992",
@@ -2065,7 +2072,8 @@
     "9193618",
     "39012690",
     "39387426",
-    "6961633"
+    "6961633",
+    "29668382"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2078,7 +2086,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2107,7 +2114,8 @@
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
-    "STAY CALM 🍃"
+    "STAY CALM 🍃",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
