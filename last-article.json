@@ -1,7 +1,7 @@
 {
-  "runCount": 309,
-  "lastTitle": "అందరూ చేస్తున్నారని",
-  "lastDate": "2026-12-07T15:59:35.149Z",
+  "runCount": 310,
+  "lastTitle": "ఆలోచన కంటే చర్య",
+  "lastDate": "2026-12-08T12:46:27.745Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2031,10 +2031,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "అందరూ చేస్తే నువ్వూ చేస్తావా?",
       "concept": null
+    },
+    {
+      "title": "ఆలోచన కంటే చర్య",
+      "screen": "ఎక్కువగా ఆలోచిస్తే భయం పెరుగుతుంది, కానీ చిన్న చర్య తీసుకుంటే మనసు ధైర్యంగా మారుతుంది, కాబట్టి ఆందోళన వచ్చినప్పుడు ఇంకా ఆలోచించే బదులు ఒక చిన్న పని చేసి చూడు.",
+      "image": "distant fireworks over a calm lake at night, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "ఎక్కువ ఆలోచించి ఆగిపోతున్నావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "11469051",
     "15202170",
     "31044992",
     "38344808",
@@ -2073,7 +2080,8 @@
     "39012690",
     "39387426",
     "6961633",
-    "29668382"
+    "29668382",
+    "7374814"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2085,7 +2093,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2115,7 +2122,8 @@
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
     "STAY CALM 🍃",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
