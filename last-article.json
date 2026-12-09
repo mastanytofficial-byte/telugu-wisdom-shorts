@@ -1,7 +1,7 @@
 {
-  "runCount": 310,
-  "lastTitle": "ఆలోచన కంటే చర్య",
-  "lastDate": "2026-12-08T12:46:27.745Z",
+  "runCount": 311,
+  "lastTitle": "పైకి చూసే పోలిక",
+  "lastDate": "2026-12-09T14:05:48.069Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2039,10 +2039,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "ఎక్కువ ఆలోచించి ఆగిపోతున్నావా?",
       "concept": null
+    },
+    {
+      "title": "పైకి చూసే పోలిక",
+      "screen": "నీకంటే ముందున్నవాళ్లతో పోల్చుకుంటే నిరాశ, ఇప్పుడిప్పుడే మొదలుపెట్టినవాళ్లను చూస్తే నువ్వు ఎంత ముందుకు వచ్చావో తెలుస్తుంది, కాబట్టి మధ్యమధ్యలో వెనక్కి తిరిగి కూడా చూసుకో.",
+      "image": "a lone kayak on a glassy lake at dawn, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "ఎవరిని చూసి పోల్చుకోవాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "15202170",
     "31044992",
     "38344808",
     "40891278",
@@ -2081,7 +2088,8 @@
     "39387426",
     "6961633",
     "29668382",
-    "7374814"
+    "7374814",
+    "10861977"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2092,7 +2100,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2123,7 +2130,8 @@
     "MINDSET 🧠",
     "STAY CALM 🍃",
     "REALITY OF LIFE 💯",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
