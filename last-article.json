@@ -1,7 +1,7 @@
 {
-  "runCount": 311,
-  "lastTitle": "పైకి చూసే పోలిక",
-  "lastDate": "2026-12-09T14:05:48.069Z",
+  "runCount": 312,
+  "lastTitle": "ఇరవై ఐదు ఐదు",
+  "lastDate": "2026-12-10T16:16:32.857Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2047,10 +2047,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "ఎవరిని చూసి పోల్చుకోవాలి?",
       "concept": null
+    },
+    {
+      "title": "ఇరవై ఐదు ఐదు",
+      "screen": "ఇరవై ఐదు నిమిషాలు పూర్తి శ్రద్ధతో పని చేసి, ఐదు నిమిషాలు విరామం తీసుకుంటే అలసట లేకుండా ఎక్కువ పని చేయవచ్చు, ఈ పద్ధతిని ఈరోజే ప్రయత్నించు.",
+      "image": "a snow-covered pine forest in soft morning light, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "ఎక్కువ పని అలసట లేకుండా ఎలా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "31044992",
     "38344808",
     "40891278",
     "12222644",
@@ -2089,7 +2096,8 @@
     "6961633",
     "29668382",
     "7374814",
-    "10861977"
+    "10861977",
+    "37852074"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2099,7 +2107,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2131,7 +2138,8 @@
     "STAY CALM 🍃",
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
