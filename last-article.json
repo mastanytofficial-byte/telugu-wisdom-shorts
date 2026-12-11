@@ -1,7 +1,7 @@
 {
-  "runCount": 312,
-  "lastTitle": "ఇరవై ఐదు ఐదు",
-  "lastDate": "2026-12-10T16:16:32.857Z",
+  "runCount": 313,
+  "lastTitle": "కృషి కొలత",
+  "lastDate": "2026-12-11T17:30:49.995Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2055,10 +2055,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "ఎక్కువ పని అలసట లేకుండా ఎలా?",
       "concept": null
+    },
+    {
+      "title": "కృషి కొలత",
+      "screen": "ఫలితం మన చేతిలో ఉండదు కానీ కృషి మన చేతిలో ఉంటుంది, కాబట్టి ఈరోజు ఎంత గెలిచావు అని కాకుండా ఎంత ప్రయత్నించావు అని కొలుచుకుంటే మనసు ప్రశాంతంగా ఉంటుంది.",
+      "image": "a wooden hut by a river in warm evening light, cinematic vertical photography",
+      "topLabel": "INNER POWER 🔥",
+      "hook": "ఈరోజు నువ్వు దేన్ని కొలుచుకుంటావు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "38344808",
     "40891278",
     "12222644",
     "30512846",
@@ -2097,7 +2104,8 @@
     "29668382",
     "7374814",
     "10861977",
-    "37852074"
+    "37852074",
+    "27100094"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2106,7 +2114,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2139,7 +2146,8 @@
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
     "REALITY OF LIFE 💯",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "INNER POWER 🔥"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
