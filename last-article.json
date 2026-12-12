@@ -1,7 +1,7 @@
 {
-  "runCount": 313,
-  "lastTitle": "కృషి కొలత",
-  "lastDate": "2026-12-11T17:30:49.995Z",
+  "runCount": 314,
+  "lastTitle": "విజయంలో అదృష్టం",
+  "lastDate": "2026-12-12T16:22:44.536Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2063,10 +2063,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "ఈరోజు నువ్వు దేన్ని కొలుచుకుంటావు?",
       "concept": null
+    },
+    {
+      "title": "విజయంలో అదృష్టం",
+      "screen": "ఏ విజయంలోనైనా కష్టంతో పాటు కొంత అదృష్టం కూడా ఉంటుంది, కాబట్టి విజయం వచ్చినప్పుడు గర్వపడకుండా వినయంగా ఉండు, ఓడినప్పుడు కూడా అంతా నీ తప్పే కాదని గుర్తుంచుకో.",
+      "image": "a spotlight-like sunbeam on a wooden stage in a dark hall, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "విజయం ఎంత నీది, ఎంత అదృష్టానిది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "40891278",
     "12222644",
     "30512846",
     "40169252",
@@ -2105,7 +2112,8 @@
     "7374814",
     "10861977",
     "37852074",
-    "27100094"
+    "27100094",
+    "19802056"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
@@ -2113,7 +2121,6 @@
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2147,7 +2154,8 @@
     "BE BRAVE 🦁",
     "REALITY OF LIFE 💯",
     "KEEP GROWING 🌱",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
