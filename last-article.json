@@ -1,7 +1,7 @@
 {
-  "runCount": 314,
-  "lastTitle": "విజయంలో అదృష్టం",
-  "lastDate": "2026-12-12T16:22:44.536Z",
+  "runCount": 315,
+  "lastTitle": "ఖాళీ సమయం హక్కు",
+  "lastDate": "2026-12-13T15:22:46.627Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2071,10 +2071,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "విజయం ఎంత నీది, ఎంత అదృష్టానిది?",
       "concept": null
+    },
+    {
+      "title": "ఖాళీ సమయం హక్కు",
+      "screen": "ఎప్పుడూ బిజీగా ఉండటం గొప్ప విషయం కాదు, నీకోసం ఖాళీ సమయం ఉంచుకోకపోతే మనసు అలసిపోతుంది, కాబట్టి వారంలో కొన్ని గంటలు ఏ పనీ పెట్టుకోకుండా ఖాళీగా ఉంచుకో.",
+      "image": "a glowing window in a snowy cabin at dusk, cinematic vertical photography",
+      "topLabel": "STAY CALM 🍃",
+      "hook": "ఎప్పుడూ బిజీగా ఉండటం మంచిదా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "12222644",
     "30512846",
     "40169252",
     "34705488",
@@ -2113,14 +2120,14 @@
     "10861977",
     "37852074",
     "27100094",
-    "19802056"
+    "19802056",
+    "39848125"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2155,7 +2162,8 @@
     "REALITY OF LIFE 💯",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "STAY CALM 🍃"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
