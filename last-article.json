@@ -1,7 +1,7 @@
 {
-  "runCount": 315,
-  "lastTitle": "ఖాళీ సమయం హక్కు",
-  "lastDate": "2026-12-13T15:22:46.627Z",
+  "runCount": 316,
+  "lastTitle": "వయసు అడ్డు కాదు",
+  "lastDate": "2026-12-14T16:45:13.704Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2079,10 +2079,17 @@
       "topLabel": "STAY CALM 🍃",
       "hook": "ఎప్పుడూ బిజీగా ఉండటం మంచిదా?",
       "concept": null
+    },
+    {
+      "title": "వయసు అడ్డు కాదు",
+      "screen": "కొత్తది నేర్చుకోవడానికి, కొత్త పని మొదలుపెట్టడానికి వయసు అడ్డు కాదు, మెదడు ఏ వయసులోనైనా కొత్తది నేర్చుకోగలదు, కాబట్టి ఆలస్యమైంది అని ఆగిపోకు.",
+      "image": "a bright door opening onto a golden meadow, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "మొదలుపెట్టడానికి నాకు వయసు మించిపోయిందా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "30512846",
     "40169252",
     "34705488",
     "4077472",
@@ -2121,13 +2128,13 @@
     "37852074",
     "27100094",
     "19802056",
-    "39848125"
+    "39848125",
+    "31260597"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2163,7 +2170,8 @@
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
-    "STAY CALM 🍃"
+    "STAY CALM 🍃",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
