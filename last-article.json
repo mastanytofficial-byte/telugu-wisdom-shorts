@@ -1,7 +1,7 @@
 {
-  "runCount": 317,
-  "lastTitle": "మర్యాదగా కాదనడం",
-  "lastDate": "2026-12-15T07:00:30.182Z",
+  "runCount": 318,
+  "lastTitle": "నిశ్శబ్ద నాయకుడు",
+  "lastDate": "2026-12-15T21:06:02.594Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2095,10 +2095,17 @@
       "topLabel": "TRUE WORDS ⏳",
       "hook": "కాదు అని ఎలా చెప్పాలి?",
       "concept": null
+    },
+    {
+      "title": "నిశ్శబ్ద నాయకుడు",
+      "screen": "గొప్ప నాయకులు ఎక్కువగా మాట్లాడరు, ఎక్కువగా ప్రశ్నలు అడుగుతారు, ఎందుకంటే ఇతరుల ఆలోచనలను బయటకు తీసుకురావడం వాళ్లకు తెలుసు, కాబట్టి నువ్వు మాట్లాడటం కంటే ప్రశ్నించడం అలవాటు చేసుకో.",
+      "image": "a sunrise breaking over a calm desert dune, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "గొప్ప నాయకులు ఎక్కువగా ఏం చేస్తారు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "34705488",
     "4077472",
     "38450642",
     "34543361",
@@ -2137,11 +2144,11 @@
     "19802056",
     "39848125",
     "31260597",
-    "8676983"
+    "8676983",
+    "16001169"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2179,7 +2186,8 @@
     "LIFE LESSON 💡",
     "STAY CALM 🍃",
     "NEW BEGINNING 🌅",
-    "TRUE WORDS ⏳"
+    "TRUE WORDS ⏳",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
