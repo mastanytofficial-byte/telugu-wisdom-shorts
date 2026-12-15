@@ -1,7 +1,7 @@
 {
-  "runCount": 316,
-  "lastTitle": "వయసు అడ్డు కాదు",
-  "lastDate": "2026-12-14T16:45:13.704Z",
+  "runCount": 317,
+  "lastTitle": "మర్యాదగా కాదనడం",
+  "lastDate": "2026-12-15T07:00:30.182Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2087,10 +2087,17 @@
       "topLabel": "NEW BEGINNING 🌅",
       "hook": "మొదలుపెట్టడానికి నాకు వయసు మించిపోయిందా?",
       "concept": null
+    },
+    {
+      "title": "మర్యాదగా కాదనడం",
+      "screen": "ఒక్కోసారి కాదు అని చెప్పడం కష్టంగా అనిపించినప్పుడు నేను ఇప్పుడు చేయలేను, కానీ తర్వాత చూద్దాం అని మర్యాదగా చెప్పడం నేర్చుకో, ఇది బంధాన్ని కాపాడుతూనే నిన్ను కాపాడుతుంది.",
+      "image": "a quiet temple pond reflecting a sunset sky, cinematic vertical photography",
+      "topLabel": "TRUE WORDS ⏳",
+      "hook": "కాదు అని ఎలా చెప్పాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "40169252",
     "34705488",
     "4077472",
     "38450642",
@@ -2129,12 +2136,12 @@
     "27100094",
     "19802056",
     "39848125",
-    "31260597"
+    "31260597",
+    "8676983"
   ],
   "themeHistory": [
     "MIND SECRET 🧠",
     "MIND SECRET 🧠",
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2171,7 +2178,8 @@
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
     "STAY CALM 🍃",
-    "NEW BEGINNING 🌅"
+    "NEW BEGINNING 🌅",
+    "TRUE WORDS ⏳"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
