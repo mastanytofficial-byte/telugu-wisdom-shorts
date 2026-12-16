@@ -1,7 +1,7 @@
 {
-  "runCount": 318,
-  "lastTitle": "నిశ్శబ్ద నాయకుడు",
-  "lastDate": "2026-12-15T21:06:02.594Z",
+  "runCount": 319,
+  "lastTitle": "ఊహ నిజం కాదు",
+  "lastDate": "2026-12-16T13:06:11.871Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2103,10 +2103,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "గొప్ప నాయకులు ఎక్కువగా ఏం చేస్తారు?",
       "concept": null
+    },
+    {
+      "title": "ఊహ నిజం కాదు",
+      "screen": "మనసులో వచ్చే ప్రతి ఆలోచనా నిజం కాదు, చాలాసార్లు అవి భయం చెప్పే ఊహలే, ఆలోచన వచ్చినప్పుడు ఇది నిజమా ఊహా అని ఒకసారి అడుగు.",
+      "image": "a glowing candle on a dark table with soft bokeh, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "ప్రతి ఆలోచన నిజమేనా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "4077472",
     "38450642",
     "34543361",
     "18223694",
@@ -2145,10 +2152,10 @@
     "39848125",
     "31260597",
     "8676983",
-    "16001169"
+    "16001169",
+    "8195692"
   ],
   "themeHistory": [
-    "MIND SECRET 🧠",
     "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
@@ -2187,7 +2194,8 @@
     "STAY CALM 🍃",
     "NEW BEGINNING 🌅",
     "TRUE WORDS ⏳",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
