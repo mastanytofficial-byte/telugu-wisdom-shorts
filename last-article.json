@@ -1,7 +1,7 @@
 {
-  "runCount": 320,
-  "lastTitle": "భయంతోనే అడుగు",
-  "lastDate": "2026-12-17T07:59:22.249Z",
+  "runCount": 321,
+  "lastTitle": "అన్నింటికీ సరే",
+  "lastDate": "2026-12-17T13:38:50.575Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2119,10 +2119,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "భయం పోయాకే మొదలుపెడతావా?",
       "concept": null
+    },
+    {
+      "title": "అన్నింటికీ సరే",
+      "screen": "ప్రతిసారీ సరే అనేవాళ్లు చివరికి తమ సొంత పనులకే సమయం లేక అలసిపోతారు, వద్దు అని చెప్పడం స్వార్థం కాదు, నిన్ను కాపాడుకునే మార్గం.",
+      "image": "a field of marigold flowers at sunrise with soft mist, cinematic vertical photography",
+      "topLabel": "INNER POWER 🔥",
+      "hook": "అందరికీ సరే అంటున్నావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "34543361",
     "18223694",
     "27355474",
     "39004498",
@@ -2161,10 +2168,10 @@
     "8676983",
     "16001169",
     "8195692",
-    "39976951"
+    "39976951",
+    "27770491"
   ],
   "themeHistory": [
-    "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "SILENT POWER 🤫",
@@ -2203,7 +2210,8 @@
     "TRUE WORDS ⏳",
     "SILENT POWER 🤫",
     "MINDSET 🧠",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "INNER POWER 🔥"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
