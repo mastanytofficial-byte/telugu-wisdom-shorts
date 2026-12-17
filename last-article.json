@@ -1,7 +1,7 @@
 {
-  "runCount": 319,
-  "lastTitle": "ఊహ నిజం కాదు",
-  "lastDate": "2026-12-16T13:06:11.871Z",
+  "runCount": 320,
+  "lastTitle": "భయంతోనే అడుగు",
+  "lastDate": "2026-12-17T07:59:22.249Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2111,10 +2111,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "ప్రతి ఆలోచన నిజమేనా?",
       "concept": null
+    },
+    {
+      "title": "భయంతోనే అడుగు",
+      "screen": "భయం పోయాక ధైర్యం వస్తుందని ఎదురుచూస్తే ఎప్పటికీ రాదు, ధైర్యం భయంతో ఉండగానే చేసిన పనిలోనే పుడుతుంది, కాబట్టి వణుకుతూనే ఒక్క అడుగు వేయి.",
+      "image": "a person on a scooter on a coastal road at sunset, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "భయం పోయాకే మొదలుపెడతావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "38450642",
     "34543361",
     "18223694",
     "27355474",
@@ -2153,10 +2160,10 @@
     "31260597",
     "8676983",
     "16001169",
-    "8195692"
+    "8195692",
+    "39976951"
   ],
   "themeHistory": [
-    "BE BRAVE 🦁",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
@@ -2195,7 +2202,8 @@
     "NEW BEGINNING 🌅",
     "TRUE WORDS ⏳",
     "SILENT POWER 🤫",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
