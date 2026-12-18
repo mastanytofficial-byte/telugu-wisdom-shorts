@@ -1,7 +1,7 @@
 {
-  "runCount": 322,
-  "lastTitle": "ఆశలు నిరాశలు",
-  "lastDate": "2026-12-18T07:39:54.040Z",
+  "runCount": 323,
+  "lastTitle": "కళ్లు చూసి మాట్లాడు",
+  "lastDate": "2026-12-18T13:11:22.062Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2135,10 +2135,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "ఎక్కువ ఆశ పెడితే ఏమవుతుంది?",
       "concept": null
+    },
+    {
+      "title": "కళ్లు చూసి మాట్లాడు",
+      "screen": "ఎవరితోనైనా మాట్లాడేటప్పుడు కళ్లలోకి చూస్తే మనం నమ్మదగినవాళ్లుగా కనిపిస్తామని చెబుతారు, కాబట్టి ఎదుటివాళ్లను చూడకుండా ఫోన్ లేదా నేలను చూస్తూ మాట్లాడే అలవాటును మార్చుకో.",
+      "image": "sunbeams falling on a stone temple corridor, cinematic vertical photography",
+      "topLabel": "TRUE WORDS ⏳",
+      "hook": "ఎదుటివాళ్లు నిన్ను ఎలా నమ్ముతారు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "27355474",
     "39004498",
     "34850031",
     "30700900",
@@ -2177,10 +2184,10 @@
     "8195692",
     "39976951",
     "27770491",
-    "10095099"
+    "10095099",
+    "35210678"
   ],
   "themeHistory": [
-    "REALITY OF LIFE 💯",
     "SILENT POWER 🤫",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
@@ -2219,7 +2226,8 @@
     "MINDSET 🧠",
     "BE BRAVE 🦁",
     "INNER POWER 🔥",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "TRUE WORDS ⏳"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
