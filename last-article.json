@@ -1,7 +1,7 @@
 {
-  "runCount": 321,
-  "lastTitle": "అన్నింటికీ సరే",
-  "lastDate": "2026-12-17T13:38:50.575Z",
+  "runCount": 322,
+  "lastTitle": "ఆశలు నిరాశలు",
+  "lastDate": "2026-12-18T07:39:54.040Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2127,10 +2127,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "అందరికీ సరే అంటున్నావా?",
       "concept": null
+    },
+    {
+      "title": "ఆశలు నిరాశలు",
+      "screen": "మనం ఎక్కువ ఆశ పెట్టుకున్న విషయం జరగకపోతే నిరాశ కూడా అంతే ఎక్కువగా ఉంటుంది, కాబట్టి ప్రయత్నం పూర్తిగా చేసి ఫలితం విషయంలో కొంచెం తేలికగా ఉండు.",
+      "image": "a window with a view of distant lightning over hills at dusk, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "ఎక్కువ ఆశ పెడితే ఏమవుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "18223694",
     "27355474",
     "39004498",
     "34850031",
@@ -2169,10 +2176,10 @@
     "16001169",
     "8195692",
     "39976951",
-    "27770491"
+    "27770491",
+    "10095099"
   ],
   "themeHistory": [
-    "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "SILENT POWER 🤫",
     "KEEP GROWING 🌱",
@@ -2211,7 +2218,8 @@
     "SILENT POWER 🤫",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
