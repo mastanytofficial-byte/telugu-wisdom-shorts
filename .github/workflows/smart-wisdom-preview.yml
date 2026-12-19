@@ -1,0 +1,41 @@
+name: Smart wisdom preview (no upload)
+on:
+  push:
+    branches: [smart-wisdom-preview]
+    paths:
+      - 'smart_preview/**'
+      - '.github/workflows/smart-wisdom-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/smart-wisdom-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core fonts-noto-extra
+          npm ci --no-audit --no-fund
+      - name: Verify preview source
+        run: node --check smart_preview/render.js
+      - name: Render two previews using existing Pexels access
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: node smart_preview/render.js /tmp/smart-wisdom-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-sutra-smart-preview
+          path: |
+            /tmp/smart-wisdom-preview/*.mp4
+            /tmp/smart-wisdom-preview/*.jpg
+            /tmp/smart-wisdom-preview/sources.json
+          if-no-files-found: error
+          retention-days: 7

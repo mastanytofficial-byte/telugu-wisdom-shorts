@@ -1,0 +1,24 @@
+[
+  {
+    "id": "self-respect",
+    "theme": "SELF RESPECT",
+    "hook": ["అందరికీ నచ్చాలని", "బతుకుతున్నావా?"],
+    "beats": [
+      {"lines": ["ప్రతి ఒక్కరినీ", "సంతోషపెట్టడం", "నీ బాధ్యత కాదు."], "highlight": 2},
+      {"lines": ["నీకు నచ్చినట్లు", "జీవించడం కూడా", "ముఖ్యమే."], "highlight": 2},
+      {"lines": ["నీ నిర్ణయాలకు", "నీ విలువలకు", "గౌరవం ఇవ్వు."], "highlight": 2}
+    ],
+    "queries": ["person walking alone beach sunset", "silhouette person ocean sunset", "woman looking at ocean sunset"]
+  },
+  {
+    "id": "courage",
+    "theme": "INNER POWER",
+    "hook": ["భయం పోయాకే", "మొదలుపెడతావా?"],
+    "beats": [
+      {"lines": ["భయం పోయే వరకు", "ఎదురు చూస్తే", "మొదలు పెట్టలేవు."], "highlight": 2},
+      {"lines": ["భయం ఉన్నా సరే,", "ఒక చిన్న అడుగు", "ముందుకు వేయి."], "highlight": 1},
+      {"lines": ["ధైర్యం అనేది", "ప్రయత్నం చేస్తూనే", "పెరుగుతుంది."], "highlight": 2}
+    ],
+    "queries": ["hiker walking mountain trail sunrise", "person walking uphill forest", "hiking path mountain sunrise"]
+  }
+]
