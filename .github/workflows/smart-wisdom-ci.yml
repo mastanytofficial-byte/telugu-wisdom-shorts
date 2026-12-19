@@ -1,0 +1,46 @@
+name: Smart wisdom release checks (no upload)
+on:
+  push:
+    branches: [smart-wisdom-release]
+    paths:
+      - 'smart_wisdom.js'
+      - 'wisdom_simple.js'
+      - 'tools/smart_wisdom_check.js'
+      - '.github/workflows/smart-wisdom-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.ref == 'refs/heads/smart-wisdom-release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core fonts-noto-extra
+          npm ci --no-audit --no-fund
+      - name: Syntax and all-quote validation
+        run: |
+          node --check wisdom_simple.js
+          node --check theme_balance.js
+          node --check smart_wisdom.js
+          node tools/smart_wisdom_check.js --unit-only
+      - name: Live Pexels render and audio verification
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: node tools/smart_wisdom_check.js /tmp/smart-release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smart-wisdom-release-verification
+          path: |
+            /tmp/smart-release/example-*.mp4
+            /tmp/smart-release/example-*.json
+          retention-days: 3
+          if-no-files-found: error
