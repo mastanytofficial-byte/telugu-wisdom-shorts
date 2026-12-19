@@ -30,9 +30,10 @@ function plan(q){
   const hookDuration=Math.max(2.35,Math.min(3.2,words(q.hook).length*.43));
   const slides=[{text:normalize(q.hook),hook:true,seconds:hookDuration}];
   chunks.forEach((t,i)=>slides.push({text:t,hook:false,seconds:Math.max(2.55,words(t).length/2.15)+(i===chunks.length-1?.75:0)}));
-  const total=slides.reduce((s,x)=>s+x.seconds,0);
+  const ctaSeconds=1.8;
+  const total=slides.reduce((s,x)=>s+x.seconds,0)+ctaSeconds;
   if(total<7||total>24)throw Error('Unsupported reading duration');
-  return {slides,total};
+  return {slides,total,ctaSeconds};
 }
 const TOPIC_MAP=[
  [/బంధ|మిత్ర|స్నేహ|ప్రేమ|కుటుంబ|దగ్గర|relationship|friendship|family|trust/i,['two people walking sunset','two people sitting together park','friends walking beach']],
@@ -88,7 +89,9 @@ function emphasis(text,marks){
   const mark=new Set((Array.isArray(marks)?marks:[]).map(clean).filter(Boolean));
   return words(text).map(w=>mark.has(clean(w))?'<span class="gold">'+esc(w)+'</span>':esc(w)).join(' ');
 }
-function frameHtml({slide,q,top,index,count,font,headline,brightness,opacity}){
+const CTAS=['నచ్చితే లైక్ చేయండి','అవసరమైన వారికి షేర్ చేయండి','మీ అభిప్రాయం కామెంట్ చేయండి','రోజూ కొత్త మాట కోసం సబ్‌స్క్రైబ్ చేయండి'];
+function selectCTA(index){return CTAS[((Number(index)||0)%CTAS.length+CTAS.length)%CTAS.length|0]}
+function frameHtml({slide,q,top,index,count,font,headline,brightness,opacity,cta=''}){
  const body=slide.hook?esc(slide.text):emphasis(slide.text,q.highlightWords);
  const strength=brightness<60?.36:brightness>155?.66:.51;
  const size=slide.hook?112:98;
@@ -103,12 +106,13 @@ function frameHtml({slide,q,top,index,count,font,headline,brightness,opacity}){
  .theme{font:600 27px Arial,sans-serif;letter-spacing:2.3px;color:#ffe4a7;margin-bottom:30px;text-shadow:0 2px 8px #000c}
  .text{width:100%;font-family:${slide.hook?'Head':'Body'},sans-serif;font-size:${size}px;font-weight:700;line-height:1.34;white-space:normal;overflow-wrap:normal;color:${slide.hook?'#ffe4a7':'#fffaf2'};text-shadow:0 3px 8px #000d,0 1px 1px #000;opacity:${opacity}}
  .gold{color:#ffda85}.rule{height:4px;width:82px;background:#e9cc86;margin-top:36px;border-radius:3px}
- .progress{position:absolute;left:85px;right:175px;top:1435px;display:flex;gap:8px}.progress b{height:5px;flex:1;border-radius:3px;background:#fff6}.progress .on{background:#f4d285}
- </style></head><body><div class="shade"></div><div class="brand">TRUE SUTRA</div><div class="content"><div class="theme">${esc(String(top||'LIFE LESSON').replace(/[^\p{L}\p{N} ]/gu,'').trim())}</div><div class="text">${body}</div><div class="rule"></div></div><div class="progress">${Array.from({length:count},(_,i)=>'<b class="'+(i<=index?'on':'')+'"></b>').join('')}</div></body></html>`;
+ .cta{position:absolute;left:80px;right:165px;top:1340px;min-height:88px;padding:12px 20px;background:rgba(10,12,16,.82);border:1px solid #e9cc86;border-radius:15px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Body,sans-serif;font-weight:700;font-size:43px;line-height:1.3;color:#ffe4a7;white-space:normal;text-shadow:0 1px 3px #0009}
+ .progress{position:absolute;left:85px;right:175px;top:1470px;display:flex;gap:8px}.progress b{height:5px;flex:1;border-radius:3px;background:#fff6}.progress .on{background:#f4d285}
+ </style></head><body><div class="shade"></div><div class="brand">TRUE SUTRA</div><div class="content"><div class="theme">${esc(String(top||'LIFE LESSON').replace(/[^\p{L}\p{N} ]/gu,'').trim())}</div><div class="text">${body}</div><div class="rule"></div></div>${cta?'<div class="cta">'+esc(cta)+'</div>':''}<div class="progress">${Array.from({length:count},(_,i)=>'<b class="'+(i<=index?'on':'')+'"></b>').join('')}</div></body></html>`;
 }
 async function renderSmart({bg,bgIsVideo,q,top,deps}){
  const {puppeteer,CHROME_PATH,WORK_DIR,pickBgm,log}=deps;
- const {slides,total}=plan(q);
+ const {slides,total,ctaSeconds}=plan(q);
  const dir=path.join(WORK_DIR,'smart-frames');fs.mkdirSync(dir,{recursive:true});
  const font=['/usr/share/fonts/truetype/noto/NotoSansTelugu-SemiBold.ttf',path.join(__dirname,'assets/fonts/Mandali-Regular.ttf'),'/usr/share/fonts/truetype/noto/NotoSansTelugu-Bold.ttf'].find(p=>fs.existsSync(p));
  const headline=[path.join(__dirname,'assets/fonts/Ramabhadra-Regular.ttf'),font].find(p=>p&&fs.existsSync(p));
@@ -144,6 +148,15 @@ async function renderSmart({bg,bgIsVideo,q,top,deps}){
      await page.evaluate(()=>{document.querySelector('.text').style.opacity='1'});
    }
    const p=path.join(dir,'slide-'+i+'.png');await page.screenshot({path:p,omitBackground:true});timeline.push({p,d:slide.seconds-(i>0?.10:0)});
+   if(i===slides.length-1){
+     const cta=selectCTA(deps.ctaIndex);
+     await page.evaluate((value)=>{
+       const box=document.createElement('div');box.className='cta';box.textContent=value;document.body.appendChild(box);
+     },cta);
+     const validCTA=await page.evaluate(()=>{const box=document.querySelector('.cta'),r=box.getBoundingClientRect();return box.scrollWidth<=box.clientWidth+1&&r.bottom<1460&&r.top>document.querySelector('.text').getBoundingClientRect().bottom;});
+     if(!validCTA)throw Error('Smart CTA layout overflow');
+     const cp=path.join(dir,'cta.png');await page.screenshot({path:cp,omitBackground:true});timeline.push({p:cp,d:ctaSeconds});
+   }
   }
  }finally{await browser.close()}
  const list=path.join(dir,'timeline.txt');fs.writeFileSync(list,timeline.map(x=>"file '"+x.p+"'\nduration "+x.d.toFixed(3)).join('\n')+"\nfile '"+timeline.at(-1).p+"'\n");
@@ -166,4 +179,4 @@ async function renderSmart({bg,bgIsVideo,q,top,deps}){
 async function withFallback(smart,legacy,log){
  try{return await smart()}catch(e){logSafe(log,'SMART renderer fallback: '+String(e.message||e).slice(0,220));return legacy()}
 }
-module.exports={plan,topicQueries,pickFootage,renderSmart,withFallback,splitBeats};
+module.exports={plan,topicQueries,pickFootage,renderSmart,withFallback,splitBeats,selectCTA};

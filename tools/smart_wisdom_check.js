@@ -13,6 +13,7 @@ async function main(){
    }catch(e){if(e.code==='ERR_ASSERTION')throw e;unsupported++}
  }
  assert(passed>=Math.floor(data.length*.95),'Most curated quotes must support smart format');
+ assert.equal(new Set([0,1,2,3].map(smart.selectCTA)).size,4);assert.equal(smart.selectCTA(4),smart.selectCTA(0));
  const answer=await smart.withFallback(async()=>{throw Error('forced render failure')},async()=>42,console.log);assert.equal(answer,42);
  assert.equal(await smart.withFallback(async()=>7,async()=>{throw Error('legacy unexpectedly ran')}),7);
  console.log('Curated plans:',passed,'eligible;',unsupported,'legacy-only. Fallback test passed.');
@@ -32,7 +33,7 @@ async function main(){
  for(let i=0;i<chosen.length;i++){
   const q=chosen[i],WORK_DIR=path.join(out,'sample-'+i);fs.mkdirSync(WORK_DIR,{recursive:true});
   const bg=await smart.pickFootage(q,{WORK_DIR,state:()=>({usedBg}),get,log:console.log});usedBg.push(bg.id);
-  const mp4=await smart.renderSmart({bg:bg.path,bgIsVideo:true,q,top:q.topLabel,deps:{puppeteer,CHROME_PATH,WORK_DIR,pickBgm:()=>path.join(root,'assets','bgm-motivation.mp3'),log:console.log}});
+  const mp4=await smart.renderSmart({bg:bg.path,bgIsVideo:true,q,top:q.topLabel,deps:{puppeteer,CHROME_PATH,WORK_DIR,ctaIndex:i===2?3:i,pickBgm:()=>path.join(root,'assets','bgm-motivation.mp3'),log:console.log}});
   fs.copyFileSync(mp4,path.join(out,'example-'+(i+1)+'.mp4'));
   fs.writeFileSync(path.join(out,'example-'+(i+1)+'.json'),JSON.stringify({title:q.title,hook:q.hook,screen:q.screen,pexelsId:bg.id,seconds:smart.plan(q).total},null,2));
  }
