@@ -1,7 +1,7 @@
 {
-  "runCount": 324,
-  "lastTitle": "గుంపులో బద్ధకం",
-  "lastDate": "2026-12-19T07:20:33.888Z",
+  "runCount": 325,
+  "lastTitle": "శాంతం అంటుకుంటుంది",
+  "lastDate": "2026-12-19T09:19:59.891Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2151,10 +2151,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "గుంపులో ఎందుకు కష్టం తగ్గుతుంది?",
       "concept": null
+    },
+    {
+      "title": "శాంతం అంటుకుంటుంది",
+      "screen": "శాంతంగా ఉండేవాళ్ల చుట్టూ ఉన్నవాళ్లు కూడా ప్రశాంతంగా మారతారు, ఎందుకంటే భావాలు ఒకరి నుంచి ఒకరికి వ్యాపిస్తాయి, కాబట్టి గందరగోళంలో కూడా నీ స్వరాన్ని తక్కువగా, నెమ్మదిగా ఉంచుకో.",
+      "image": "a person meditating on a rock by a river at dawn, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "గందరగోళంలో నువ్వెలా ఉంటావు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "34850031",
     "30700900",
     "20752400",
     "33032826",
@@ -2193,10 +2200,10 @@
     "27770491",
     "10095099",
     "35210678",
-    "41645506"
+    "41645506",
+    "15175817"
   ],
   "themeHistory": [
-    "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "NEW BEGINNING 🌅",
     "STAY CALM 🍃",
@@ -2235,7 +2242,8 @@
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
