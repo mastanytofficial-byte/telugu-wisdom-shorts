@@ -13,10 +13,11 @@ function splitBeats(text){
   const groups=[];let p=0;
   while(p<tokens.length){
     let remaining=tokens.length-p;
-    if(remaining<=8){groups.push(tokens.slice(p).join(' '));break;}
-    let n=7;
+    if(remaining<=10){groups.push(tokens.slice(p).join(' '));break;}
+    let n=8;
     // Prefer a natural clause ending, while avoiding tiny trailing fragments.
-    for(let k=9;k>=5;k--){if(p+k<tokens.length&&tokens.length-p-k>=3&&/[,.!?;…]$/.test(tokens[p+k-1])){n=k;break;}}
+    for(let k=10;k>=4;k--){if(p+k<tokens.length&&tokens.length-p-k>=4&&/[,.!?;…]$/.test(tokens[p+k-1])){n=k;break;}}
+    if(n===8){for(let k=10;k>=4;k--){if(p+k<tokens.length&&tokens.length-p-k>=4&&/(?:ఉన్నప్పుడు|అయితే|కంటే|అని|చెప్పుకుంటే|చేస్తే|చెబితే|కావాలంటే|వల్ల|నుంచి|ఎప్పుడు|తర్వాత|లేకుండా|కాకుండా)$/.test(tokens[p+k-1])){n=k;break;}}}
     if(remaining-n<3)n=remaining;
     groups.push(tokens.slice(p,p+n).join(' '));p+=n;
   }
@@ -26,15 +27,17 @@ function splitBeats(text){
 function plan(q){
   if(!q||q.story||!normalize(q.hook)||!normalize(q.screen))throw Error('Not a supported quote');
   const chunks=splitBeats(q.screen);
-  const hookDuration=Math.max(1.9,Math.min(3.1,words(q.hook).length*.38));
+  const hookDuration=Math.max(2.35,Math.min(3.2,words(q.hook).length*.43));
   const slides=[{text:normalize(q.hook),hook:true,seconds:hookDuration}];
-  chunks.forEach((t,i)=>slides.push({text:t,hook:false,seconds:Math.max(2.15,words(t).length/2.55)+(i===chunks.length-1?.48:0)}));
+  chunks.forEach((t,i)=>slides.push({text:t,hook:false,seconds:Math.max(2.55,words(t).length/2.15)+(i===chunks.length-1?.75:0)}));
   const total=slides.reduce((s,x)=>s+x.seconds,0);
   if(total<7||total>24)throw Error('Unsupported reading duration');
   return {slides,total};
 }
 const TOPIC_MAP=[
- [/భయం|ధైర్య|అడుగు|courage|fear|determination|mountain trail|hiking/i,['hiker walking mountain trail sunrise','person walking uphill forest','mountain sunrise']],
+ [/బంధ|మిత్ర|స్నేహ|ప్రేమ|కుటుంబ|దగ్గర|relationship|friendship|family|trust/i,['two people walking sunset','two people sitting together park','friends walking beach']],
+ [/వాయిదా|బద్ధక|procrastination/i,['person working at desk window','person writing notebook desk','quiet desk morning']],
+ [/భయం|ధైర్య|courage|fear|determination|mountain trail|hiking/i,['hiker walking mountain trail sunrise','person walking uphill forest','mountain sunrise']],
  [/ఒంటరి|బాధ|దిగులు|lonely|loneliness|sad|rain|grief/i,['person walking alone beach sunset','person sitting window rain','ocean waves sunset']],
  [/మనసు|ప్రశాంత|ఒత్తిడి|calm|peace|stress|gentle/i,['gentle ocean waves golden hour','sunlight forest quiet path','calm lake sunrise']],
  [/బంధ|మిత్ర|స్నేహ|ప్రేమ|కుటుంబ|relationship|friendship|family|trust/i,['two people walking sunset','people sitting together park','sunset beach walking']],
@@ -44,8 +47,8 @@ const TOPIC_MAP=[
  [/ఆశ|కొత్త|hope|new.beginning|sunrise/i,['golden sunrise mountain','sunrise road','morning sun forest']]
 ];
 function topicQueries(q){
-  const hay=[q.title,q.hook,q.screen,q.mood,q.image].join(' ');
-  const hit=TOPIC_MAP.find(([re])=>re.test(hay));
+  const strong=[q.title,q.hook].join(' '),body=q.screen||'',visual=[q.mood,q.image].join(' ');
+  const hit=TOPIC_MAP.find(([re])=>re.test(strong))||TOPIC_MAP.find(([re])=>re.test(body))||TOPIC_MAP.find(([re])=>re.test(visual));
   return hit?hit[1]:['peaceful nature golden hour','ocean sunset','misty forest sunlight'];
 }
 function exec(program,args,opts={}){
