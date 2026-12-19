@@ -1,7 +1,7 @@
 {
-  "runCount": 323,
-  "lastTitle": "కళ్లు చూసి మాట్లాడు",
-  "lastDate": "2026-12-18T13:11:22.062Z",
+  "runCount": 324,
+  "lastTitle": "గుంపులో బద్ధకం",
+  "lastDate": "2026-12-19T07:20:33.888Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2143,10 +2143,17 @@
       "topLabel": "TRUE WORDS ⏳",
       "hook": "ఎదుటివాళ్లు నిన్ను ఎలా నమ్ముతారు?",
       "concept": null
+    },
+    {
+      "title": "గుంపులో బద్ధకం",
+      "screen": "చాలామంది కలిసి పనిచేసేటప్పుడు ప్రతి ఒక్కరూ కొంచెం తక్కువ కష్టపడే అవకాశం ఉంటుంది, కాబట్టి గుంపులో పని చేసేటప్పుడు ప్రతి ఒక్కరికీ ఒక స్పష్టమైన బాధ్యత ఇవ్వడం మంచిది.",
+      "image": "a quiet foggy bridge at sunrise with a lone cyclist, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "గుంపులో ఎందుకు కష్టం తగ్గుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39004498",
     "34850031",
     "30700900",
     "20752400",
@@ -2185,10 +2192,10 @@
     "39976951",
     "27770491",
     "10095099",
-    "35210678"
+    "35210678",
+    "41645506"
   ],
   "themeHistory": [
-    "SILENT POWER 🤫",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "NEW BEGINNING 🌅",
@@ -2227,7 +2234,8 @@
     "BE BRAVE 🦁",
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
-    "TRUE WORDS ⏳"
+    "TRUE WORDS ⏳",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
