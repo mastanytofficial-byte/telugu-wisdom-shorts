@@ -31,26 +31,40 @@ function plan(q){
   const slides=[{text:normalize(q.hook),hook:true,seconds:hookDuration}];
   chunks.forEach((t,i)=>slides.push({text:t,hook:false,seconds:Math.max(2.55,words(t).length/2.15)+(i===chunks.length-1?.75:0)}));
   const ctaSeconds=1.8;
+  // Allow extra reading time on short quotes. Never truncate longer text.
+  const raw=slides.slice(1).reduce((s,x)=>s+x.seconds,0);
+  const target=Math.max(12-hookDuration-ctaSeconds,Math.min(raw,16-hookDuration-ctaSeconds));
+  for(const slide of slides.slice(1)){
+    slide.seconds=Math.max(2.2,words(slide.text).length/2.55,slide.seconds*target/raw);
+  }
   const total=slides.reduce((s,x)=>s+x.seconds,0)+ctaSeconds;
   if(total<7||total>24)throw Error('Unsupported reading duration');
   return {slides,total,ctaSeconds};
 }
 const TOPIC_MAP=[
+ [/నిద్ర|నిద్రలే|sleep/i,['morning bedroom sunlight','alarm clock morning','window curtains sunrise']],
+ [/ఫోన్|స్క్రీన్|phone|social media/i,['person putting phone down','person using phone window','phone on desk']],
+ [/చదువ|పరీక్ష|study|exam/i,['student reading library','person writing notebook','books study desk']],
+ [/డబ్బు|ఖర్చు|ఆదాయం|money|budget/i,['person planning budget','wallet on table','person writing ledger']],
+ [/మాట్లాడ|వినడం|సంభాషణ|listening/i,['friends in conversation','two people talking outdoors','person listening cafe']],
  [/బంధ|మిత్ర|స్నేహ|ప్రేమ|కుటుంబ|దగ్గర|relationship|friendship|family|trust/i,['two people walking sunset','two people sitting together park','friends walking beach']],
  [/వాయిదా|బద్ధక|procrastination/i,['person working at desk window','person writing notebook desk','quiet desk morning']],
  [/భయం|ధైర్య|courage|fear|determination|mountain trail|hiking/i,['hiker walking mountain trail sunrise','person walking uphill forest','mountain sunrise']],
  [/ఒంటరి|బాధ|దిగులు|lonely|loneliness|sad|rain|grief/i,['person walking alone beach sunset','person sitting window rain','ocean waves sunset']],
  [/మనసు|ప్రశాంత|ఒత్తిడి|calm|peace|stress|gentle/i,['gentle ocean waves golden hour','sunlight forest quiet path','calm lake sunrise']],
- [/బంధ|మిత్ర|స్నేహ|ప్రేమ|కుటుంబ|relationship|friendship|family|trust/i,['two people walking sunset','people sitting together park','sunset beach walking']],
+
  [/గౌరవ|నిన్ను|నమ్మక|self.respect|self.belief|confidence/i,['person walking on beach sunset','person walking city golden hour','open road sunset']],
  [/సమయం|ఓపిక|సహన|patience|time|waiting/i,['clouds mountain sunset','slow flowing river','sunlight through trees']],
  [/కృషి|పని|విజయ|ప్రయత్న|effort|success|work|growth|focus/i,['person walking trail sunrise','working desk window sunlight','mountain dawn']],
  [/ఆశ|కొత్త|hope|new.beginning|sunrise/i,['golden sunrise mountain','sunrise road','morning sun forest']]
 ];
-function topicQueries(q){
+function topicQueries(q,history=[]){
   const strong=[q.title,q.hook].join(' '),body=q.screen||'',visual=[q.mood,q.image].join(' ');
   const hit=TOPIC_MAP.find(([re])=>re.test(strong))||TOPIC_MAP.find(([re])=>re.test(body))||TOPIC_MAP.find(([re])=>re.test(visual));
-  return hit?hit[1]:['peaceful nature golden hour','ocean sunset','misty forest sunlight'];
+  const options=hit?hit[1]:['peaceful nature golden hour','ocean sunset','misty forest sunlight'];
+  // Rotate related searches, preferring ones absent from recent successful uploads.
+  const recent=history.slice(-40).map(row=>row?.visualQuery);
+  return [...options].sort((a,b)=>recent.lastIndexOf(a)-recent.lastIndexOf(b));
 }
 function exec(program,args,opts={}){
  return execFileSync(program,args.map(String),{stdio:'pipe',maxBuffer:8*1024*1024,timeout:240000,...opts});
@@ -60,7 +74,7 @@ function ff(args){return exec('ffmpeg',['-hide_banner','-loglevel','error','-y',
 async function pickFootage(q,{WORK_DIR,state,get,log}){
   const key=process.env.PEXELS_API_KEY;if(!key)throw Error('Pexels unavailable');
   const {total}=plan(q),recent=new Set((state().usedBg||[]).map(String));
-  for(const query of topicQueries(q)){
+  for(const query of topicQueries(q,state().used||[])){
     try{
       const r=await get('https://api.pexels.com/videos/search?orientation=portrait&per_page=18&query='+encodeURIComponent(query),{headers:{Authorization:key}},18000);
       if(!r.ok)continue;
@@ -76,7 +90,7 @@ async function pickFootage(q,{WORK_DIR,state,get,log}){
           const dest=path.join(WORK_DIR,'smart-bg.mp4');fs.writeFileSync(dest,buf);
           const m=probe(dest);if(Number(m.format.duration)<total)continue;
           logSafe(log,'SMART footage: '+query+' (Pexels '+v.id+')');
-          return {path:dest,id:v.id};
+          return {path:dest,id:v.id,query};
         }catch(e){logSafe(log,'SMART footage candidate failed; continuing');}
       }
     }catch(e){logSafe(log,'SMART visual query unavailable; continuing');}
@@ -137,7 +151,7 @@ async function renderSmart({bg,bgIsVideo,q,top,deps}){
      const t=document.querySelector('.text'),c=document.querySelector('.content');const size0=parseFloat(getComputedStyle(t).fontSize);
      for(let s=size0;s>=68;s-=4){
        t.style.fontSize=s+'px';
-       if(t.scrollWidth<=t.clientWidth+1&&t.getBoundingClientRect().height<=c.clientHeight-130&&t.getBoundingClientRect().bottom<1330)return {ok:true,font:s};
+       if(document.querySelector('.rule').getBoundingClientRect().bottom<1335&&t.scrollWidth<=t.clientWidth+1&&t.getBoundingClientRect().height<=c.clientHeight-130&&t.getBoundingClientRect().bottom<1330)return {ok:true,font:s};
      }
      return {ok:false};
    });
@@ -153,7 +167,16 @@ async function renderSmart({bg,bgIsVideo,q,top,deps}){
      await page.evaluate((value)=>{
        const box=document.createElement('div');box.className='cta';box.textContent=value;document.body.appendChild(box);
      },cta);
-     const validCTA=await page.evaluate(()=>{const box=document.querySelector('.cta'),r=box.getBoundingClientRect();return box.scrollWidth<=box.clientWidth+1&&r.bottom<1460&&r.top>document.querySelector('.text').getBoundingClientRect().bottom;});
+     const validCTA=await page.evaluate(async()=>{
+       const box=document.querySelector('.cta');
+       await document.fonts.ready;
+       for(let size=43;size>=35;size-=2){
+         box.style.fontSize=size+'px';
+         const r=box.getBoundingClientRect();
+         if(box.scrollWidth<=box.clientWidth+1&&r.bottom<1460&&r.top>document.querySelector('.rule').getBoundingClientRect().bottom+4)return true;
+       }
+       return false;
+     });
      if(!validCTA)throw Error('Smart CTA layout overflow');
      const cp=path.join(dir,'cta.png');await page.screenshot({path:cp,omitBackground:true});timeline.push({p:cp,d:ctaSeconds});
    }
