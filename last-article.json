@@ -1,7 +1,7 @@
 {
-  "runCount": 325,
-  "lastTitle": "శాంతం అంటుకుంటుంది",
-  "lastDate": "2026-12-19T09:19:59.891Z",
+  "runCount": 326,
+  "lastTitle": "వెంటనే బహుమతి",
+  "lastDate": "2026-12-19T12:39:32.952Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2159,10 +2159,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "గందరగోళంలో నువ్వెలా ఉంటావు?",
       "concept": null
+    },
+    {
+      "title": "వెంటనే బహుమతి",
+      "screen": "ఒక మంచి అలవాటు చేసిన వెంటనే చిన్న బహుమతి పొందితే మెదడు ఆ అలవాటును ఇష్టపడుతుంది, కాబట్టి వ్యాయామం తర్వాత ఇష్టమైన పండు లేదా పాట వంటి చిన్న ఆనందం పెట్టుకో.",
+      "image": "an old stone well in a village at dawn, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "అలవాటు ఇష్టంగా మారాలంటే?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "30700900",
     "20752400",
     "33032826",
     "19593873",
@@ -2201,10 +2208,10 @@
     "10095099",
     "35210678",
     "41645506",
-    "15175817"
+    "15175817",
+    "33098414"
   ],
   "themeHistory": [
-    "INNER POWER 🔥",
     "NEW BEGINNING 🌅",
     "STAY CALM 🍃",
     "MINDSET 🧠",
@@ -2243,7 +2250,8 @@
     "LIFE LESSON 💡",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
