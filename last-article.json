@@ -1,7 +1,7 @@
 {
-  "runCount": 326,
-  "lastTitle": "వెంటనే బహుమతి",
-  "lastDate": "2026-12-19T12:39:32.952Z",
+  "runCount": 327,
+  "lastTitle": "ప్రకృతి విరామం",
+  "lastDate": "2026-12-20T07:29:57.745Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2167,10 +2167,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "అలవాటు ఇష్టంగా మారాలంటే?",
       "concept": null
+    },
+    {
+      "title": "ప్రకృతి విరామం",
+      "screen": "కొద్దిసేపు చెట్లు, ఆకాశం చూస్తే మనసు ప్రశాంతంగా మారుతుందని చాలామంది అనుభవం, కాబట్టి ఒత్తిడిగా ఉన్న రోజు ఐదు నిమిషాలు బయట చెట్ల దగ్గర గడుపు.",
+      "image": "a tea garden hills with soft morning fog, cinematic vertical photography",
+      "topLabel": "STAY CALM 🍃",
+      "hook": "మనసు చికాకుగా ఉంటే ఎక్కడికి వెళ్లాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "20752400",
     "33032826",
     "19593873",
     "34854276",
@@ -2209,10 +2216,10 @@
     "35210678",
     "41645506",
     "15175817",
-    "33098414"
+    "33098414",
+    "39917916"
   ],
   "themeHistory": [
-    "NEW BEGINNING 🌅",
     "STAY CALM 🍃",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
@@ -2251,7 +2258,8 @@
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "SILENT POWER 🤫",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "STAY CALM 🍃"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
