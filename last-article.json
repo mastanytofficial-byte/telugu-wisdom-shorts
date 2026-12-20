@@ -1,7 +1,7 @@
 {
-  "runCount": 327,
-  "lastTitle": "ప్రకృతి విరామం",
-  "lastDate": "2026-12-20T07:29:57.745Z",
+  "runCount": 328,
+  "lastTitle": "కొత్త పేజీ",
+  "lastDate": "2026-12-20T12:45:18.493Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2175,10 +2175,17 @@
       "topLabel": "STAY CALM 🍃",
       "hook": "మనసు చికాకుగా ఉంటే ఎక్కడికి వెళ్లాలి?",
       "concept": null
+    },
+    {
+      "title": "కొత్త పేజీ",
+      "screen": "జీవితం ఒక పుస్తకం లాంటిది, కష్టమైన అధ్యాయం ముగిసిన తర్వాత కొత్త పేజీ తిప్పడానికి భయపడకు, ఎందుకంటే ఆ పేజీలో ఏం రాయాలో నిర్ణయించేది నువ్వే.",
+      "image": "an open notebook with a pen beside a sunlit window, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "కొత్త పేజీ తిప్పడానికి భయమా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "33032826",
     "19593873",
     "34854276",
     "29886727",
@@ -2217,10 +2224,10 @@
     "41645506",
     "15175817",
     "33098414",
-    "39917916"
+    "39917916",
+    "41723017"
   ],
   "themeHistory": [
-    "STAY CALM 🍃",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
     "TRUE WORDS ⏳",
@@ -2259,7 +2266,8 @@
     "REALITY OF LIFE 💯",
     "SILENT POWER 🤫",
     "KEEP GROWING 🌱",
-    "STAY CALM 🍃"
+    "STAY CALM 🍃",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
