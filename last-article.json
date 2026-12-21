@@ -1,7 +1,7 @@
 {
-  "runCount": 329,
-  "lastTitle": "నేర్చుకునే తీరు అపోహ",
-  "lastDate": "2026-12-21T08:17:57.043Z",
+  "runCount": 330,
+  "lastTitle": "చూసినా సాయం చేయం",
+  "lastDate": "2026-12-21T15:57:29.155Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2191,10 +2191,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "నేర్చుకోవడానికి సరైన పద్ధతి ఏది?",
       "concept": null
+    },
+    {
+      "title": "చూసినా సాయం చేయం",
+      "screen": "చుట్టూ చాలామంది ఉన్నప్పుడు ఎవరో ఒకరు సాయం చేస్తారులే అని ప్రతి ఒక్కరూ అనుకుంటారు, అందుకే ఎవరికైనా సాయం అవసరమైతే ఆలోచించకుండా నువ్వే ముందుకు వెళ్లు.",
+      "image": "a hilltop village above clouds at sunrise, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "అందరూ చూస్తే ఎవరు సాయం చేస్తారు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "34854276",
     "29886727",
     "27223232",
     "39477088",
@@ -2233,10 +2240,10 @@
     "33098414",
     "39917916",
     "41723017",
-    "29279469"
+    "29279469",
+    "26184244"
   ],
   "themeHistory": [
-    "BE BRAVE 🦁",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "STAY CALM 🍃",
@@ -2275,7 +2282,8 @@
     "KEEP GROWING 🌱",
     "STAY CALM 🍃",
     "NEW BEGINNING 🌅",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
