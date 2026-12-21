@@ -1,7 +1,7 @@
 {
-  "runCount": 328,
-  "lastTitle": "కొత్త పేజీ",
-  "lastDate": "2026-12-20T12:45:18.493Z",
+  "runCount": 329,
+  "lastTitle": "నేర్చుకునే తీరు అపోహ",
+  "lastDate": "2026-12-21T08:17:57.043Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2183,10 +2183,17 @@
       "topLabel": "NEW BEGINNING 🌅",
       "hook": "కొత్త పేజీ తిప్పడానికి భయమా?",
       "concept": null
+    },
+    {
+      "title": "నేర్చుకునే తీరు అపోహ",
+      "screen": "నేను ఇలా చదివితేనే నేర్చుకుంటాను అనే నమ్మకం చాలాసార్లు అపోహే అని పరిశోధనలు చెబుతున్నాయి, ఏ పద్ధతి అయినా సాధన, అభ్యాసం ఉంటే ఫలితం ఇస్తుంది, కాబట్టి ఏ పద్ధతినీ గుడ్డిగా నమ్మకు.",
+      "image": "a tall bridge over a river at blue hour with city lights, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "నేర్చుకోవడానికి సరైన పద్ధతి ఏది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "19593873",
     "34854276",
     "29886727",
     "27223232",
@@ -2225,10 +2232,10 @@
     "15175817",
     "33098414",
     "39917916",
-    "41723017"
+    "41723017",
+    "29279469"
   ],
   "themeHistory": [
-    "MINDSET 🧠",
     "BE BRAVE 🦁",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
@@ -2267,7 +2274,8 @@
     "SILENT POWER 🤫",
     "KEEP GROWING 🌱",
     "STAY CALM 🍃",
-    "NEW BEGINNING 🌅"
+    "NEW BEGINNING 🌅",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
