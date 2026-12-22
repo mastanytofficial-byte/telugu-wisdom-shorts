@@ -1,7 +1,7 @@
 {
-  "runCount": 330,
-  "lastTitle": "చూసినా సాయం చేయం",
-  "lastDate": "2026-12-21T15:57:29.155Z",
+  "runCount": 331,
+  "lastTitle": "రెండో అవకాశం",
+  "lastDate": "2026-12-22T08:21:57.891Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2199,10 +2199,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "అందరూ చూస్తే ఎవరు సాయం చేస్తారు?",
       "concept": null
+    },
+    {
+      "title": "రెండో అవకాశం",
+      "screen": "ఒక ప్రయత్నం విఫలమైతే అది ముగింపు కాదు, అది రెండో ప్రయత్నానికి కావలసిన అనుభవం ఇస్తుంది, కాబట్టి మళ్ళీ మొదలుపెట్టేటప్పుడు ఈసారి ఏమి మార్చాలో ఒక్కటి రాసుకో.",
+      "image": "a sunrise over terraced hills with soft mist, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "ఓడిపోయాక మళ్ళీ మొదలుపెట్టగలవా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "29886727",
     "27223232",
     "39477088",
     "15365452",
@@ -2241,10 +2248,10 @@
     "39917916",
     "41723017",
     "29279469",
-    "26184244"
+    "26184244",
+    "27223237"
   ],
   "themeHistory": [
-    "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "STAY CALM 🍃",
     "KEEP GROWING 🌱",
@@ -2283,7 +2290,8 @@
     "STAY CALM 🍃",
     "NEW BEGINNING 🌅",
     "MINDSET 🧠",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
