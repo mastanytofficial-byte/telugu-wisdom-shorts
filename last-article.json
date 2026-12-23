@@ -1,7 +1,7 @@
 {
-  "runCount": 333,
-  "lastTitle": "పరిపూర్ణతతో పోలిక",
-  "lastDate": "2026-12-23T08:12:55.072Z",
+  "runCount": 334,
+  "lastTitle": "తొందరపాటు తప్పులు",
+  "lastDate": "2026-12-23T14:12:30.966Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2223,10 +2223,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "ఉన్నదానికి తృప్తి ఎందుకు లేదు?",
       "concept": null
+    },
+    {
+      "title": "తొందరపాటు తప్పులు",
+      "screen": "తొందరలో చేసే పనుల్లో తప్పులు ఎక్కువగా జరుగుతాయి, ఎందుకంటే మనసు వేగంగా పోతున్నప్పుడు జాగ్రత్తను వదిలేస్తుంది, కాబట్టి ముఖ్యమైన పనికి కొంచెం ఎక్కువ సమయం కేటాయించు.",
+      "image": "a silhouetted fisherman on a boat at golden hour, cinematic vertical photography",
+      "topLabel": "STAY CALM 🍃",
+      "hook": "తొందరపడితే తప్పులు ఎందుకు వస్తాయి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "15365452",
     "29474764",
     "28829391",
     "41127144",
@@ -2265,10 +2272,10 @@
     "26184244",
     "27223237",
     "40121425",
-    "17870391"
+    "17870391",
+    "33996525"
   ],
   "themeHistory": [
-    "KEEP GROWING 🌱",
     "NEW BEGINNING 🌅",
     "INNER POWER 🔥",
     "SILENT POWER 🤫",
@@ -2307,7 +2314,8 @@
     "BE BRAVE 🦁",
     "NEW BEGINNING 🌅",
     "TRUE WORDS ⏳",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "STAY CALM 🍃"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
