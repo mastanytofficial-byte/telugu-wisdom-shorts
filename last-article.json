@@ -1,7 +1,7 @@
 {
-  "runCount": 332,
-  "lastTitle": "సాయం ఆనందం",
-  "lastDate": "2026-12-22T14:31:12.294Z",
+  "runCount": 333,
+  "lastTitle": "పరిపూర్ణతతో పోలిక",
+  "lastDate": "2026-12-23T08:12:55.072Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2215,10 +2215,17 @@
       "topLabel": "TRUE WORDS ⏳",
       "hook": "బాధగా ఉంటే ఏం చేయాలి?",
       "concept": null
+    },
+    {
+      "title": "పరిపూర్ణతతో పోలిక",
+      "screen": "అందరూ సరిగ్గా ఉన్న పరిపూర్ణ పరిస్థితితో పోల్చుకుంటే ఉన్నదానికి ఎప్పుడూ తృప్తి ఉండదు, కాబట్టి పరిపూర్ణతతో కాకుండా నిన్నటి పరిస్థితితో పోల్చి చూడు.",
+      "image": "a close-up of a candle flame with warm bokeh, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "ఉన్నదానికి తృప్తి ఎందుకు లేదు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39477088",
     "15365452",
     "29474764",
     "28829391",
@@ -2257,10 +2264,10 @@
     "29279469",
     "26184244",
     "27223237",
-    "40121425"
+    "40121425",
+    "17870391"
   ],
   "themeHistory": [
-    "STAY CALM 🍃",
     "KEEP GROWING 🌱",
     "NEW BEGINNING 🌅",
     "INNER POWER 🔥",
@@ -2299,7 +2306,8 @@
     "MINDSET 🧠",
     "BE BRAVE 🦁",
     "NEW BEGINNING 🌅",
-    "TRUE WORDS ⏳"
+    "TRUE WORDS ⏳",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
