@@ -1,7 +1,7 @@
 {
-  "runCount": 335,
-  "lastTitle": "అలవాటు రహస్యం",
-  "lastDate": "2026-12-24T08:09:38.203Z",
+  "runCount": 336,
+  "lastTitle": "నీకు నువ్వే స్నేహితుడివి",
+  "lastDate": "2026-12-24T14:15:06.700Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2239,10 +2239,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "అలవాటు ఎందుకు నిలవదు?",
       "concept": null
+    },
+    {
+      "title": "నీకు నువ్వే స్నేహితుడివి",
+      "screen": "స్నేహితుడు తప్పు చేస్తే మనం ప్రేమగా మాట్లాడతాం, కానీ మనం తప్పు చేస్తే మనల్ని మనమే తిట్టుకుంటాం, ఈసారి నీతో నువ్వు ఒక స్నేహితుడిలా మాట్లాడు.",
+      "image": "an open umbrella on a wet street with neon reflections, cinematic vertical photography",
+      "topLabel": "INNER POWER 🔥",
+      "hook": "నీకు నువ్వు స్నేహితుడివేనా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "28829391",
     "41127144",
     "12601922",
     "28074591",
@@ -2281,10 +2288,10 @@
     "40121425",
     "17870391",
     "33996525",
-    "38238836"
+    "38238836",
+    "33126108"
   ],
   "themeHistory": [
-    "INNER POWER 🔥",
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
     "MINDSET 🧠",
@@ -2323,7 +2330,8 @@
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
     "STAY CALM 🍃",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "INNER POWER 🔥"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
