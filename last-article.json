@@ -1,7 +1,7 @@
 {
-  "runCount": 334,
-  "lastTitle": "తొందరపాటు తప్పులు",
-  "lastDate": "2026-12-23T14:12:30.966Z",
+  "runCount": 335,
+  "lastTitle": "అలవాటు రహస్యం",
+  "lastDate": "2026-12-24T08:09:38.203Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2231,10 +2231,17 @@
       "topLabel": "STAY CALM 🍃",
       "hook": "తొందరపడితే తప్పులు ఎందుకు వస్తాయి?",
       "concept": null
+    },
+    {
+      "title": "అలవాటు రహస్యం",
+      "screen": "కొత్త అలవాటు పడాలంటే పెద్ద లక్ష్యం కాదు, రోజూ ఒకే సమయంలో చేసే చిన్న పని ముఖ్యం, ఎందుకంటే మెదడు పునరావృతాన్ని అలవాటుగా మారుస్తుంది.",
+      "image": "city skyline at blue hour with glowing windows and long exposure traffic, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "అలవాటు ఎందుకు నిలవదు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "29474764",
     "28829391",
     "41127144",
     "12601922",
@@ -2273,10 +2280,10 @@
     "27223237",
     "40121425",
     "17870391",
-    "33996525"
+    "33996525",
+    "38238836"
   ],
   "themeHistory": [
-    "NEW BEGINNING 🌅",
     "INNER POWER 🔥",
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
@@ -2315,7 +2322,8 @@
     "NEW BEGINNING 🌅",
     "TRUE WORDS ⏳",
     "REALITY OF LIFE 💯",
-    "STAY CALM 🍃"
+    "STAY CALM 🍃",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
