@@ -1,7 +1,7 @@
 {
-  "runCount": 336,
-  "lastTitle": "నీకు నువ్వే స్నేహితుడివి",
-  "lastDate": "2026-12-24T14:15:06.700Z",
+  "runCount": 337,
+  "lastTitle": "చిన్న మాటతో మొదలు",
+  "lastDate": "2026-12-25T08:28:05.785Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2247,10 +2247,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "నీకు నువ్వు స్నేహితుడివేనా?",
       "concept": null
+    },
+    {
+      "title": "చిన్న మాటతో మొదలు",
+      "screen": "ఎవరైనా ముందు ఒక చిన్న విన్నపానికి ఒప్పుకుంటే తర్వాత పెద్ద విన్నపానికి కూడా ఒప్పుకునే అవకాశం ఎక్కువ, కాబట్టి ఎవరికైనా మాట ఇచ్చే ముందు ఆలోచించి ఇవ్వు.",
+      "image": "a glowing city bridge at night with light trails, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "ఒక్క చిన్న మాట ఎక్కడికి తీసుకెళ్తుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "41127144",
     "12601922",
     "28074591",
     "37350757",
@@ -2289,10 +2296,10 @@
     "17870391",
     "33996525",
     "38238836",
-    "33126108"
+    "33126108",
+    "39918310"
   ],
   "themeHistory": [
-    "SILENT POWER 🤫",
     "LIFE LESSON 💡",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
@@ -2331,7 +2338,8 @@
     "REALITY OF LIFE 💯",
     "STAY CALM 🍃",
     "KEEP GROWING 🌱",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
