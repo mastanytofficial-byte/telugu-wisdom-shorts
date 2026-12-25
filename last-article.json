@@ -1,7 +1,7 @@
 {
-  "runCount": 337,
-  "lastTitle": "చిన్న మాటతో మొదలు",
-  "lastDate": "2026-12-25T08:28:05.785Z",
+  "runCount": 338,
+  "lastTitle": "రహస్యం కాపాడు",
+  "lastDate": "2026-12-25T14:11:25.215Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2255,10 +2255,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "ఒక్క చిన్న మాట ఎక్కడికి తీసుకెళ్తుంది?",
       "concept": null
+    },
+    {
+      "title": "రహస్యం కాపాడు",
+      "screen": "ఎవరైనా నమ్మి చెప్పిన రహస్యాన్ని ఎవరికీ చెప్పకుండా కాపాడేవాళ్లను ప్రజలు జీవితాంతం నమ్ముతారు, కాబట్టి ఎదుటివాళ్ల విశ్వాసాన్ని ఎప్పుడూ తేలికగా తీసుకోకు.",
+      "image": "a lone candle burning in a dark room with soft light, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "నీకు ఎవరైనా రహస్యం చెప్పగలరా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "12601922",
     "28074591",
     "37350757",
     "32078691",
@@ -2297,10 +2304,10 @@
     "33996525",
     "38238836",
     "33126108",
-    "39918310"
+    "39918310",
+    "3645616"
   ],
   "themeHistory": [
-    "LIFE LESSON 💡",
     "MINDSET 🧠",
     "BE BRAVE 🦁",
     "SILENT POWER 🤫",
@@ -2339,7 +2346,8 @@
     "STAY CALM 🍃",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
