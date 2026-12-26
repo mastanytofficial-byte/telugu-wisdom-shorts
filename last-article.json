@@ -1,7 +1,7 @@
 {
-  "runCount": 338,
-  "lastTitle": "రహస్యం కాపాడు",
-  "lastDate": "2026-12-25T14:11:25.215Z",
+  "runCount": 339,
+  "lastTitle": "సమయం ఖరీదు",
+  "lastDate": "2026-12-26T08:03:19.354Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2263,10 +2263,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "నీకు ఎవరైనా రహస్యం చెప్పగలరా?",
       "concept": null
+    },
+    {
+      "title": "సమయం ఖరీదు",
+      "screen": "డబ్బు పోతే మళ్ళీ సంపాదించవచ్చు కానీ గడిచిన సమయం తిరిగి రాదు, కాబట్టి ఎవరి కోసం, దేనికోసం సమయం ఖర్చు చేస్తున్నావో ఒక్కసారి నిజాయితీగా చూసుకో.",
+      "image": "a calm owl on a branch at dusk with warm bokeh, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "నీ సమయం ఎవరికి వెళ్తోంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "28074591",
     "37350757",
     "32078691",
     "39137891",
@@ -2305,10 +2312,10 @@
     "38238836",
     "33126108",
     "39918310",
-    "3645616"
+    "3645616",
+    "39552222"
   ],
   "themeHistory": [
-    "MINDSET 🧠",
     "BE BRAVE 🦁",
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
@@ -2347,7 +2354,8 @@
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "MINDSET 🧠",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
