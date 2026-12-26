@@ -1,7 +1,7 @@
 {
-  "runCount": 339,
-  "lastTitle": "సమయం ఖరీదు",
-  "lastDate": "2026-12-26T08:03:19.354Z",
+  "runCount": 340,
+  "lastTitle": "ఒక్కరితో మాట్లాడినట్టు",
+  "lastDate": "2026-12-26T13:37:18.036Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2271,10 +2271,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "నీ సమయం ఎవరికి వెళ్తోంది?",
       "concept": null
+    },
+    {
+      "title": "ఒక్కరితో మాట్లాడినట్టు",
+      "screen": "చాలామంది ముందు మాట్లాడటం భయంగా ఉంటే ఆ గుంపులో ఒక్క స్నేహపూర్వక ముఖాన్ని చూసి ఆయనతోనే మాట్లాడుతున్నట్టు మాట్లాడు, ఇది భయాన్ని తగ్గిస్తుంది.",
+      "image": "a calm lighthouse beam at blue hour above waves, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "వేదికపై భయం వేస్తే ఏం చేయాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "37350757",
     "32078691",
     "39137891",
     "35129342",
@@ -2313,10 +2320,10 @@
     "33126108",
     "39918310",
     "3645616",
-    "39552222"
+    "39552222",
+    "32160905"
   ],
   "themeHistory": [
-    "BE BRAVE 🦁",
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
@@ -2355,7 +2362,8 @@
     "INNER POWER 🔥",
     "MINDSET 🧠",
     "SILENT POWER 🤫",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
