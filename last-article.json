@@ -1,7 +1,7 @@
 {
-  "runCount": 340,
-  "lastTitle": "ఒక్కరితో మాట్లాడినట్టు",
-  "lastDate": "2026-12-26T13:37:18.036Z",
+  "runCount": 341,
+  "lastTitle": "చిందరవందర గది",
+  "lastDate": "2026-12-27T08:04:33.572Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2279,10 +2279,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "వేదికపై భయం వేస్తే ఏం చేయాలి?",
       "concept": null
+    },
+    {
+      "title": "చిందరవందర గది",
+      "screen": "గది చిందరవందరగా ఉంటే మనసు కూడా చికాకుగా, అలసటగా అనిపిస్తుంది, ఎందుకంటే మెదడు ప్రతి వస్తువును గమనిస్తూనే ఉంటుంది, కాబట్టి ఈరోజు ఒక చిన్న మూల శుభ్రం చేసి చూడు.",
+      "image": "a flock of birds above a field at sunrise, cinematic vertical photography",
+      "topLabel": "STAY CALM 🍃",
+      "hook": "గది వల్ల మనసు ఎందుకు చికాకవుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "32078691",
     "39137891",
     "35129342",
     "11519329",
@@ -2321,10 +2328,10 @@
     "39918310",
     "3645616",
     "39552222",
-    "32160905"
+    "32160905",
+    "34359012"
   ],
   "themeHistory": [
-    "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
@@ -2363,7 +2370,8 @@
     "MINDSET 🧠",
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "STAY CALM 🍃"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
