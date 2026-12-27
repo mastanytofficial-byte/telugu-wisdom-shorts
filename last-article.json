@@ -1,7 +1,7 @@
 {
-  "runCount": 341,
-  "lastTitle": "చిందరవందర గది",
-  "lastDate": "2026-12-27T08:04:33.572Z",
+  "runCount": 342,
+  "lastTitle": "నిజంగా వినడం",
+  "lastDate": "2026-12-27T13:50:06.872Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2287,10 +2287,17 @@
       "topLabel": "STAY CALM 🍃",
       "hook": "గది వల్ల మనసు ఎందుకు చికాకవుతుంది?",
       "concept": null
+    },
+    {
+      "title": "నిజంగా వినడం",
+      "screen": "చాలామంది వినడానికి కాదు జవాబు చెప్పడానికి వింటారు, ఎదుటివాళ్లు చెప్పేది పూర్తిగా వినగలిగితే వాళ్లు నిన్ను జీవితాంతం గుర్తుంచుకుంటారు.",
+      "image": "a tea stall at dawn with steam and warm light in a small town, cinematic vertical photography",
+      "topLabel": "SILENT POWER 🤫",
+      "hook": "నువ్వు నిజంగా వింటున్నావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39137891",
     "35129342",
     "11519329",
     "9193618",
@@ -2329,10 +2336,10 @@
     "3645616",
     "39552222",
     "32160905",
-    "34359012"
+    "34359012",
+    "32974340"
   ],
   "themeHistory": [
-    "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
@@ -2371,7 +2378,8 @@
     "SILENT POWER 🤫",
     "LIFE LESSON 💡",
     "BE BRAVE 🦁",
-    "STAY CALM 🍃"
+    "STAY CALM 🍃",
+    "SILENT POWER 🤫"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
