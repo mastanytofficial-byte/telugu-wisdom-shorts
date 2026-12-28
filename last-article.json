@@ -1,7 +1,7 @@
 {
-  "runCount": 342,
-  "lastTitle": "నిజంగా వినడం",
-  "lastDate": "2026-12-27T13:50:06.872Z",
+  "runCount": 343,
+  "lastTitle": "వదిలేయడం నేర్చుకో",
+  "lastDate": "2026-12-28T09:12:31.452Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2295,10 +2295,17 @@
       "topLabel": "SILENT POWER 🤫",
       "hook": "నువ్వు నిజంగా వింటున్నావా?",
       "concept": null
+    },
+    {
+      "title": "వదిలేయడం నేర్చుకో",
+      "screen": "ఇప్పటికే చాలా సమయం పెట్టాను కదా అని ఒక తప్పు దారిలో నడుస్తూనే ఉండటం పొరపాటు, ఎందుకంటే గడిచిన సమయం తిరిగి రాదు, భవిష్యత్తు సమయం మాత్రమే నీ చేతిలో ఉంది.",
+      "image": "a hot air balloon over green hills at sunrise, cinematic vertical photography",
+      "topLabel": "NEW BEGINNING 🌅",
+      "hook": "ఇంత పెట్టాను, ఇప్పుడెలా వదులుతాను?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "35129342",
     "11519329",
     "9193618",
     "39012690",
@@ -2337,10 +2344,10 @@
     "39552222",
     "32160905",
     "34359012",
-    "32974340"
+    "32974340",
+    "35407650"
   ],
   "themeHistory": [
-    "LIFE LESSON 💡",
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
@@ -2379,7 +2386,8 @@
     "LIFE LESSON 💡",
     "BE BRAVE 🦁",
     "STAY CALM 🍃",
-    "SILENT POWER 🤫"
+    "SILENT POWER 🤫",
+    "NEW BEGINNING 🌅"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
