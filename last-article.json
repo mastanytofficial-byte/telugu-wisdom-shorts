@@ -1,7 +1,7 @@
 {
-  "runCount": 343,
-  "lastTitle": "వదిలేయడం నేర్చుకో",
-  "lastDate": "2026-12-28T09:12:31.452Z",
+  "runCount": 344,
+  "lastTitle": "ఆశ్చర్యం వినయం",
+  "lastDate": "2026-12-28T13:35:01.152Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2303,10 +2303,17 @@
       "topLabel": "NEW BEGINNING 🌅",
       "hook": "ఇంత పెట్టాను, ఇప్పుడెలా వదులుతాను?",
       "concept": null
+    },
+    {
+      "title": "ఆశ్చర్యం వినయం",
+      "screen": "ఆకాశంలో నక్షత్రాలు లేదా పెద్ద కొండలు వంటివి చూసినప్పుడు కలిగే ఆశ్చర్యం మనసులోని అహంకారాన్ని తగ్గించి మనల్ని ఇతరులకు దగ్గర చేస్తుందని చెబుతారు, కాబట్టి ఈ రాత్రి ఒకసారి ఆకాశం చూడు.",
+      "image": "a calm sea with a distant boat under a pink sky, cinematic vertical photography",
+      "topLabel": "LIFE LESSON 💡",
+      "hook": "నక్షత్రాలు చూస్తే మనసు ఎలా మారుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "11519329",
     "9193618",
     "39012690",
     "39387426",
@@ -2345,10 +2352,10 @@
     "32160905",
     "34359012",
     "32974340",
-    "35407650"
+    "35407650",
+    "38731248"
   ],
   "themeHistory": [
-    "INNER POWER 🔥",
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
@@ -2387,7 +2394,8 @@
     "BE BRAVE 🦁",
     "STAY CALM 🍃",
     "SILENT POWER 🤫",
-    "NEW BEGINNING 🌅"
+    "NEW BEGINNING 🌅",
+    "LIFE LESSON 💡"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
