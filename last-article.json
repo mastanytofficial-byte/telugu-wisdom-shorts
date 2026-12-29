@@ -1,7 +1,7 @@
 {
-  "runCount": 345,
-  "lastTitle": "నేను ఎలాంటి మనిషిని",
-  "lastDate": "2026-12-29T09:00:55.954Z",
+  "runCount": 346,
+  "lastTitle": "ఎప్పుడు, ఎక్కడ",
+  "lastDate": "2026-12-29T12:56:33.691Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2319,10 +2319,17 @@
       "topLabel": "INNER POWER 🔥",
       "hook": "అలవాటు నిలవాలంటే ఎలా అనుకోవాలి?",
       "concept": null
+    },
+    {
+      "title": "ఎప్పుడు, ఎక్కడ",
+      "screen": "నేను వ్యాయామం చేస్తాను అనడం కంటే ఉదయం ఆరు గంటలకు ఇంటి ముందు నడుస్తాను అని ముందే నిర్ణయించుకుంటే ఆ పని చేసే అవకాశం చాలా పెరుగుతుంది.",
+      "image": "a street musician silhouette at dusk with bokeh lights, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "అనుకున్నది ఎందుకు చేయలేకపోతున్నాం?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39012690",
     "39387426",
     "6961633",
     "29668382",
@@ -2361,10 +2368,10 @@
     "32974340",
     "35407650",
     "38731248",
-    "28925348"
+    "28925348",
+    "35799015"
   ],
   "themeHistory": [
-    "TRUE WORDS ⏳",
     "MINDSET 🧠",
     "STAY CALM 🍃",
     "REALITY OF LIFE 💯",
@@ -2403,7 +2410,8 @@
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
-    "INNER POWER 🔥"
+    "INNER POWER 🔥",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-motivation.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
