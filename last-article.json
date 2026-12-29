@@ -1,7 +1,7 @@
 {
-  "runCount": 344,
-  "lastTitle": "ఆశ్చర్యం వినయం",
-  "lastDate": "2026-12-28T13:35:01.152Z",
+  "runCount": 345,
+  "lastTitle": "నేను ఎలాంటి మనిషిని",
+  "lastDate": "2026-12-29T09:00:55.954Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2311,10 +2311,17 @@
       "topLabel": "LIFE LESSON 💡",
       "hook": "నక్షత్రాలు చూస్తే మనసు ఎలా మారుతుంది?",
       "concept": null
+    },
+    {
+      "title": "నేను ఎలాంటి మనిషిని",
+      "screen": "నేను పుస్తకాలు చదవాలనుకుంటున్నాను అనడం కంటే నేను పుస్తకాలు చదివే మనిషిని అని చెప్పుకుంటే ఆ అలవాటు బలంగా నిలుస్తుంది, ఎందుకంటే మనం మన గుర్తింపుకు తగ్గట్టే నడుచుకుంటాం.",
+      "image": "a pair of hands cupping warm light, cinematic vertical photography",
+      "topLabel": "INNER POWER 🔥",
+      "hook": "అలవాటు నిలవాలంటే ఎలా అనుకోవాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "9193618",
     "39012690",
     "39387426",
     "6961633",
@@ -2353,10 +2360,10 @@
     "34359012",
     "32974340",
     "35407650",
-    "38731248"
+    "38731248",
+    "28925348"
   ],
   "themeHistory": [
-    "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
     "STAY CALM 🍃",
@@ -2395,7 +2402,8 @@
     "STAY CALM 🍃",
     "SILENT POWER 🤫",
     "NEW BEGINNING 🌅",
-    "LIFE LESSON 💡"
+    "LIFE LESSON 💡",
+    "INNER POWER 🔥"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
