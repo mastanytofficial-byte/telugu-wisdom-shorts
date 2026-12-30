@@ -1,7 +1,7 @@
 {
-  "runCount": 347,
-  "lastTitle": "మాటల రంగు",
-  "lastDate": "2026-12-30T08:55:02.244Z",
+  "runCount": 348,
+  "lastTitle": "రెండు పనుల భ్రమ",
+  "lastDate": "2026-12-30T14:38:35.527Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2335,10 +2335,17 @@
       "topLabel": "TRUE WORDS ⏳",
       "hook": "ఇతరుల గురించి మాట్లాడితే ఏమవుతుంది?",
       "concept": null
+    },
+    {
+      "title": "రెండు పనుల భ్రమ",
+      "screen": "ఒకేసారి రెండు పనులు చేస్తే రెండూ బాగా కావు, ఎందుకంటే మెదడు ఒక పని నుంచి ఇంకో పనికి మారడానికే శక్తి ఖర్చు చేస్తుంది, ఒక పని పూర్తయ్యాకే ఇంకోటి మొదలుపెట్టు.",
+      "image": "a library corner with warm lamp light and tall bookshelves, cinematic vertical photography",
+      "topLabel": "MINDSET 🧠",
+      "hook": "ఒకేసారి రెండు పనులు చేస్తున్నావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "6961633",
     "29668382",
     "7374814",
     "10861977",
@@ -2377,10 +2384,10 @@
     "38731248",
     "28925348",
     "35799015",
-    "15238832"
+    "15238832",
+    "27223235"
   ],
   "themeHistory": [
-    "STAY CALM 🍃",
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
     "REALITY OF LIFE 💯",
@@ -2419,7 +2426,8 @@
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
-    "TRUE WORDS ⏳"
+    "TRUE WORDS ⏳",
+    "MINDSET 🧠"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
