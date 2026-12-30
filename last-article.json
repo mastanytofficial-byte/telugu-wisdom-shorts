@@ -1,7 +1,7 @@
 {
-  "runCount": 346,
-  "lastTitle": "ఎప్పుడు, ఎక్కడ",
-  "lastDate": "2026-12-29T12:56:33.691Z",
+  "runCount": 347,
+  "lastTitle": "మాటల రంగు",
+  "lastDate": "2026-12-30T08:55:02.244Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2327,10 +2327,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "అనుకున్నది ఎందుకు చేయలేకపోతున్నాం?",
       "concept": null
+    },
+    {
+      "title": "మాటల రంగు",
+      "screen": "నువ్వు ఇతరుల గురించి చెప్పే మాటలు వింటున్నవాళ్ల మనసులో నీ గురించి అదే లక్షణాలను నాటుతాయి, అందుకే ఎవరినైనా పొగిడినా విమర్శించినా ఆ మాట నీ గురించే చెబుతుందని గుర్తుంచుకో.",
+      "image": "a hand reaching toward warm sunlight through trees, cinematic vertical photography",
+      "topLabel": "TRUE WORDS ⏳",
+      "hook": "ఇతరుల గురించి మాట్లాడితే ఏమవుతుంది?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "39387426",
     "6961633",
     "29668382",
     "7374814",
@@ -2369,10 +2376,10 @@
     "35407650",
     "38731248",
     "28925348",
-    "35799015"
+    "35799015",
+    "15238832"
   ],
   "themeHistory": [
-    "MINDSET 🧠",
     "STAY CALM 🍃",
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
@@ -2411,7 +2418,8 @@
     "NEW BEGINNING 🌅",
     "LIFE LESSON 💡",
     "INNER POWER 🔥",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "TRUE WORDS ⏳"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
