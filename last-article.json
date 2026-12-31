@@ -1,7 +1,7 @@
 {
-  "runCount": 349,
-  "lastTitle": "ఆకలి నిర్ణయం",
-  "lastDate": "2026-12-31T08:54:01.603Z",
+  "runCount": 350,
+  "lastTitle": "కష్టమైన సంభాషణ",
+  "lastDate": "2026-12-31T12:37:26.630Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2351,10 +2351,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "ఆకలిలో నిర్ణయం తీసుకోకు!",
       "concept": null
+    },
+    {
+      "title": "కష్టమైన సంభాషణ",
+      "screen": "కష్టమైన విషయం మాట్లాడకుండా ఆపుకుంటే అది మనసులో పెరుగుతూ పోతుంది, కానీ మాట్లాడిన తర్వాత అది అనుకున్నంత కష్టంగా ఉండదు, కాబట్టి ధైర్యం చేసి ఈరోజే మాట్లాడు.",
+      "image": "a person walking a dog along a misty river path at dawn, cinematic vertical photography",
+      "topLabel": "BE BRAVE 🦁",
+      "hook": "చెప్పాల్సిన మాట ఎందుకు ఆపుకుంటున్నావు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "7374814",
     "10861977",
     "37852074",
     "27100094",
@@ -2393,10 +2400,10 @@
     "35799015",
     "15238832",
     "27223235",
-    "8644064"
+    "8644064",
+    "36709340"
   ],
   "themeHistory": [
-    "BE BRAVE 🦁",
     "REALITY OF LIFE 💯",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
@@ -2435,7 +2442,8 @@
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "BE BRAVE 🦁"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
