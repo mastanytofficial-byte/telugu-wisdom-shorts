@@ -1,7 +1,7 @@
 {
-  "runCount": 348,
-  "lastTitle": "రెండు పనుల భ్రమ",
-  "lastDate": "2026-12-30T14:38:35.527Z",
+  "runCount": 349,
+  "lastTitle": "ఆకలి నిర్ణయం",
+  "lastDate": "2026-12-31T08:54:01.603Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2343,10 +2343,17 @@
       "topLabel": "MINDSET 🧠",
       "hook": "ఒకేసారి రెండు పనులు చేస్తున్నావా?",
       "concept": null
+    },
+    {
+      "title": "ఆకలి నిర్ణయం",
+      "screen": "ఆకలిగా ఉన్నప్పుడు తీసుకునే నిర్ణయాలు ఎక్కువగా తప్పవుతాయి, ఎందుకంటే ఆకలి కోపాన్ని, తొందరను పెంచుతుంది, ముఖ్యమైన నిర్ణయాలకు ముందు కడుపు నిండా తిను.",
+      "image": "a person reading by a lamp in a cozy dim room with rain outside, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "ఆకలిలో నిర్ణయం తీసుకోకు!",
+      "concept": null
     }
   ],
   "usedBg": [
-    "29668382",
     "7374814",
     "10861977",
     "37852074",
@@ -2385,10 +2392,10 @@
     "28925348",
     "35799015",
     "15238832",
-    "27223235"
+    "27223235",
+    "8644064"
   ],
   "themeHistory": [
-    "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
     "REALITY OF LIFE 💯",
     "KEEP GROWING 🌱",
@@ -2427,7 +2434,8 @@
     "INNER POWER 🔥",
     "KEEP GROWING 🌱",
     "TRUE WORDS ⏳",
-    "MINDSET 🧠"
+    "MINDSET 🧠",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
