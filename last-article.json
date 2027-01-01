@@ -1,7 +1,7 @@
 {
-  "runCount": 350,
-  "lastTitle": "కష్టమైన సంభాషణ",
-  "lastDate": "2026-12-31T12:37:26.630Z",
+  "runCount": 351,
+  "lastTitle": "ఇంకా చేయలేదు",
+  "lastDate": "2027-01-01T13:04:07.668Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2359,10 +2359,17 @@
       "topLabel": "BE BRAVE 🦁",
       "hook": "చెప్పాల్సిన మాట ఎందుకు ఆపుకుంటున్నావు?",
       "concept": null
+    },
+    {
+      "title": "ఇంకా చేయలేదు",
+      "screen": "నేను చేయలేను అనే మాటకు బదులు నేను ఇంకా చేయలేదు అని మార్చుకుంటే మెదడు నేర్చుకునే దారిలో ఆలోచిస్తుంది, ఆ ఒక్క పదం నీ ప్రయత్నాన్ని మార్చగలదు.",
+      "image": "a pair of old boots on a mountain trail at sunrise, cinematic vertical photography",
+      "topLabel": "KEEP GROWING 🌱",
+      "hook": "చేయలేను అనే బదులు ఏమనాలి?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "10861977",
     "37852074",
     "27100094",
     "19802056",
@@ -2401,10 +2408,10 @@
     "15238832",
     "27223235",
     "8644064",
-    "36709340"
+    "36709340",
+    "16600665"
   ],
   "themeHistory": [
-    "REALITY OF LIFE 💯",
     "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
@@ -2443,7 +2450,8 @@
     "TRUE WORDS ⏳",
     "MINDSET 🧠",
     "REALITY OF LIFE 💯",
-    "BE BRAVE 🦁"
+    "BE BRAVE 🦁",
+    "KEEP GROWING 🌱"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-3.mp3"
 }
