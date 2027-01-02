@@ -1,7 +1,7 @@
 {
-  "runCount": 351,
-  "lastTitle": "ఇంకా చేయలేదు",
-  "lastDate": "2027-01-01T13:04:07.668Z",
+  "runCount": 352,
+  "lastTitle": "సమయం తక్కువ అంచనా",
+  "lastDate": "2027-01-02T08:44:24.362Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2367,10 +2367,17 @@
       "topLabel": "KEEP GROWING 🌱",
       "hook": "చేయలేను అనే బదులు ఏమనాలి?",
       "concept": null
+    },
+    {
+      "title": "సమయం తక్కువ అంచనా",
+      "screen": "ఏదైనా పనికి ఎంత సమయం పడుతుందో మనం ఎప్పుడూ తక్కువగా అంచనా వేస్తాం, అందుకే ప్రతి పనికి అనుకున్న సమయానికి అదనంగా కొంచెం సమయం కలుపుకుని ప్లాన్ చేసుకో.",
+      "image": "a road sign in fog on a lonely mountain pass at dawn, cinematic vertical photography",
+      "topLabel": "REALITY OF LIFE 💯",
+      "hook": "పని ఎప్పుడూ ఆలస్యం ఎందుకు?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "37852074",
     "27100094",
     "19802056",
     "39848125",
@@ -2409,10 +2416,10 @@
     "27223235",
     "8644064",
     "36709340",
-    "16600665"
+    "16600665",
+    "40983416"
   ],
   "themeHistory": [
-    "KEEP GROWING 🌱",
     "INNER POWER 🔥",
     "LIFE LESSON 💡",
     "STAY CALM 🍃",
@@ -2451,7 +2458,8 @@
     "MINDSET 🧠",
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
-    "KEEP GROWING 🌱"
+    "KEEP GROWING 🌱",
+    "REALITY OF LIFE 💯"
   ],
-  "lastBgm": "bgm-3.mp3"
+  "lastBgm": "bgm-2.mp3"
 }
