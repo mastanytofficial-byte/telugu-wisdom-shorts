@@ -1,7 +1,7 @@
 {
-  "runCount": 352,
-  "lastTitle": "సమయం తక్కువ అంచనా",
-  "lastDate": "2027-01-02T08:44:24.362Z",
+  "runCount": 353,
+  "lastTitle": "సమయం ఇవ్వడం",
+  "lastDate": "2027-01-02T13:59:02.429Z",
   "used": [
     {
       "title": "చిన్న ప్రయత్నం, పెద్ద ఫలం",
@@ -2375,10 +2375,17 @@
       "topLabel": "REALITY OF LIFE 💯",
       "hook": "పని ఎప్పుడూ ఆలస్యం ఎందుకు?",
       "concept": null
+    },
+    {
+      "title": "సమయం ఇవ్వడం",
+      "screen": "డబ్బు కంటే ఎవరికైనా నీ సమయాన్ని ఇవ్వడం చాలా విలువైన బహుమతి, ఎందుకంటే సమయం తిరిగి రాదు, కాబట్టి ఈ వారం ఎవరికైనా పూర్తి శ్రద్ధతో ఒక గంట కేటాయించు.",
+      "image": "a sailboat silhouette on an orange sea at sunset, cinematic vertical photography",
+      "topLabel": "TRUE WORDS ⏳",
+      "hook": "ఎవరికైనా ఒక గంట ఇచ్చావా?",
+      "concept": null
     }
   ],
   "usedBg": [
-    "27100094",
     "19802056",
     "39848125",
     "31260597",
@@ -2417,10 +2424,10 @@
     "8644064",
     "36709340",
     "16600665",
-    "40983416"
+    "40983416",
+    "27946633"
   ],
   "themeHistory": [
-    "INNER POWER 🔥",
     "LIFE LESSON 💡",
     "STAY CALM 🍃",
     "NEW BEGINNING 🌅",
@@ -2459,7 +2466,8 @@
     "REALITY OF LIFE 💯",
     "BE BRAVE 🦁",
     "KEEP GROWING 🌱",
-    "REALITY OF LIFE 💯"
+    "REALITY OF LIFE 💯",
+    "TRUE WORDS ⏳"
   ],
-  "lastBgm": "bgm-2.mp3"
+  "lastBgm": "bgm-motivation.mp3"
 }
